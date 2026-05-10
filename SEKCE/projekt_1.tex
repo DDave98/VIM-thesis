@@ -1,0 +1,138 @@
+%--------------------------------------------------------------
+\subsection{Projekt 1 – Informační systém pro firmu}
+%--------------------------------------------------------------
+
+\subsubsection*{Cíl}
+Cílem projektu je navrhnout a~implementovat vícestránkovou dynamickou
+webovou aplikaci v jazycích HTML, CSS, JavaScript a~PHP s napojením na
+databázi. Žáci si procvičí celý vývojový cyklus od analýzy požadavků
+přes návrh databázové struktury až po implementaci, testování a~předání
+dokumentace.
+
+\subsubsection*{Cílová skupina}
+Žáci 3. či 4. ročníku, předmět Programování. Předpokládaná
+znalost HTML, CSS, základů JavaScriptu a~PHP včetně práce s databází MySQL.
+
+\subsubsection*{Časová dotace}
+\noindent Projekt zabere 6–8 vyučovacích hodin rozdělených do 3–4 dvouhodinových bloků.\\
+
+\begin{itemize}
+  \item \textbf{Blok 1} – Analýza požadavků, WBS diagram, ER diagram,
+    rozdělení rolí a~plán práce (Kanban/Gantt).
+  \item \textbf{Blok 2–3} – Implementace frontendu a~backendu, průběžné
+    code review, verzování v Gitu.
+  \item \textbf{Blok 4} – Testování, ladění chyb, dokončení dokumentace,
+    prezentace výsledků.
+\end{itemize}
+
+\subsubsection*{Role ve skupině}
+
+\begin{table}[h]
+  \centering
+  \caption{Role ve skupině – Projekt 1}
+  \source{Zdroj: vlastní příprava}
+  \label{tab:role_p1}
+  \begin{tabular}{p{3.5cm}p{10cm}}
+    \toprule
+    \textbf{Role} & \textbf{Náplň} \\
+    \midrule
+    Product Owner / Dokumentátor &
+      Formuluje požadavky, vytváří WBS diagram, RACI matici, fiktivní
+      rozpočet a~technickou dokumentaci. Koordinuje skupinu a~komunikuje
+      s vyučujícím. \\
+      \midrule
+    Frontend vývojář &
+      Implementuje HTML strukturu a~CSS styling všech stránek.
+      Zajišťuje responzivní design a~přístupnost. \\
+      \midrule
+    QA / DevOps &
+      Navrhuje testovací plán, stará se o repozitář a~nasazení aplikace, podílí se na tvorbě dokumentace.  \\
+      \midrule
+    Backend vývojář &
+      Implementuje PHP logiku, zpracování formulářů, připojení
+      k databázi a~administrátorský panel. \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Nepovinné bonusové úkoly: Návrh sémantické struktury stránky, implementace ARIA atributů, alternativní texty obrázků, správné popisky formulářových prvků. Test stránky validátorem W3C\footnote{Odkaz na validator w3C: \url{https://validator.w3.org/}} a~nástrojem WAVE\footnote{Odkaz na nástroj: \url{https://wave.webaim.org/}}. 
+
+\subsubsection*{Varianty zadání}
+Každá skupina obdrží jednu variantu. Všechny varianty mají stejné technické požadavky, ale liší se pouze tématem a~datovým modelem, čímž vzniká prostor pro závěrečné srovnání různých přístupů. \\
+
+%\begin{enumerate}[label=\textbf{Varianta \Alph*:}]
+
+  \noindent\textbf{Varianta A: Informační systém knihovny} \\
+    Webová aplikace pro správu knihovního fondu. Systém umožňuje     evidenci knih (název, autor, ISBN, rok vydání, žánr, počet kusů),     registraci čtenářů a~evidenci výpůjček včetně termínu vrácení.     Administrátor může přidávat, upravovat a~mazat záznamy. Veřejná část     webu umožňuje vyhledávání v katalogu bez přihlášení.
+    
+    \begin{itemize}
+      \item Minimální počet tabulek v databázi: knihy, čtenáři, výpůjčky,
+        žánry.
+      \item Povinné funkce: vyhledávání podle názvu a~autora, filtrování
+        podle žánru, zobrazení dostupnosti knihy, upozornění na prošlé
+        výpůjčky. \\
+    \end{itemize}
+
+  \noindent\textbf{Varianta B: Informační systém vlakového dopravce (České dráhy)} \\
+    Webová aplikace pro zobrazení jízdního řádu a~rezervaci místenek.
+    Systém eviduje vlaky, stanice, spoje a~cestující. Registrovaný
+    uživatel může vyhledat spoj mezi dvěma stanicemi, rezervovat místo
+    a~zobrazit historii svých rezervací. Administrátor spravuje seznam
+    spojů a~sleduje obsazenost.
+    \begin{itemize}
+      \item Minimální počet tabulek: vlaky, stanice, spoje, cestující,
+        rezervace.
+      \item Povinné funkce: vyhledávání spoje podle stanice odjezdu
+        a~příjezdu, zobrazení obsazenosti vlaku, správa rezervací. \\
+    \end{itemize}
+
+  \noindent\textbf{Varianta C: Školní systém pro správu rozvrhů a~suplování} \\
+    Webová aplikace pro správu rozvrhu hodin a~evidenci suplování.
+    Systém eviduje učitele, předměty, třídy a~učebny. Administrátor
+    (zástupce ředitele) zadává suplování, systém automaticky zobrazuje
+    aktuální rozvrh s úpravami. Učitelé se přihlásí a~vidí svůj rozvrh.
+    \begin{itemize}
+      \item Minimální počet tabulek: učitelé, předměty, třídy, učebny,
+        rozvrh, suplování.
+      \item Povinné funkce: zobrazení rozvrhu pro třídu i učitele,
+        zadání a~zobrazení suplování, filtrování podle dne. \\
+    \end{itemize}
+
+  \noindent\textbf{Varianta D: E-shop s elektronikou} \\
+    Webová aplikace pro jednoduchý e-shop. Systém eviduje produkty
+    (název, popis, cena, skladová zásoba, kategorie) a~objednávky.
+    Nepřihlášený uživatel může procházet katalog a~přidávat zboží
+    do košíku. Přihlášený uživatel může dokončit objednávku a~zobrazit
+    její historii. Administrátor spravuje produkty a~sleduje objednávky.
+    \begin{itemize}
+      \item Minimální počet tabulek: produkty, kategorie, uživatelé,
+        objednávky, položky objednávky.
+      \item Povinné funkce: košík, filtrování podle kategorie a~ceny,
+        správa skladu, přehled objednávek.
+    \end{itemize}
+
+%\end{enumerate}
+\vspace{3mm}
+
+\subsubsection*{Povinné výstupy skupiny}
+\begin{itemize}
+  \item Funkční webová aplikace nasazená na školním serveru nebo
+    localhost.
+  \item ER diagram databázové struktury.
+  \item WBS diagram rozdělení práce.
+  \item RACI matice odpovědností.
+  \item Fiktivní rozpočet projektu (tabulka s odhadem hodin a~sazeb).
+  \item Sdílený repozitář kódu (GitHub/GitLab) s historií commitů.
+  \item Technická dokumentace (popis architektury, použité technologie,
+    návod ke spuštění, popis databázového schématu).
+  \item Krátká prezentace výsledků (5–10 minut).
+  \item Sekvenční diagramy pro zadané funkce.
+  \item Odhad náročnosti úkolů, ganttův diagram, případně i kanban tabule. 
+  \item Analýza rizik včetně diagramu rybí kosti.
+  
+\end{itemize}
+
+\subsubsection*{Způsob hodnocení}
+Hodnocení probíhá podle rubriky uvedené v Příloze~\ref{app:rubrika}.
+Skupinové hodnocení tvoří 90 bodů (oblasti 1–4), individuální složka
+ze vzájemného hodnocení tvoří zbývajících 10 bodů.

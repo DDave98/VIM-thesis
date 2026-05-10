@@ -1,0 +1,253 @@
+%==============================================================================
+% Šablona závěrečné práce kurzu – inspirováno šablonou VUT Brno (FEKT)
+% Balíček thesis v4.13 – https://latex.fekt.vut.cz/
+% Upraveno pro: Vzdělávací institut moderního vzdělávání (VIM)
+%==============================================================================
+
+\documentclass[a4paper,oneside,onecolumn,12pt]{report}
+
+%------------------------------------------------------------------------------
+% ZÁKLADNÍ BALÍČKY
+%------------------------------------------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[czech]{babel}
+\usepackage{lmodern}
+\usepackage{geometry}
+\geometry{
+  a4paper,
+  top=25mm,
+  bottom=25mm,
+  left=35mm,       % širší levý okraj pro vazbu
+  right=25mm,
+}
+\usepackage{setspace}
+\onehalfspacing    % řádkování 1,5 (dle doporučení VUT)
+
+\usepackage{graphicx}
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=blue,
+  pdftitle={Skupinová práce – návrh konkrétní vyučovací jednotky},
+  pdfauthor={Ing. David Michalica},
+}
+\usepackage{indentfirst}  % odsazení prvního odstavce
+\usepackage{parskip}
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+
+\usepackage{booktabs}     % hezké tabulky
+\usepackage{amsmath}      % matematika
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{listings}     % zdrojový kód (pokud je potřeba)
+\usepackage{xcolor}
+\usepackage{fancyhdr}     % záhlaví a zápatí
+\usepackage{emptypage}    % prázdné stránky bez záhlaví
+\usepackage{tocloft}      % formátování obsahu
+\usepackage{csquotes}     % české uvozovky
+
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{pdflscape}
+\usepackage{multirow}
+
+% Bibliografie – ISO 690 styl
+\usepackage[
+  backend=biber,
+  style=iso-numeric,
+  sortlocale=cs_CZ,
+  autolang=other,
+]{biblatex}
+\addbibresource{literatura.bib}
+
+%------------------------------------------------------------------------------
+% INFORMACE O PRÁCI – UPRAVTE ZDE
+%------------------------------------------------------------------------------
+\newcommand{\PraceTitul}{Skupinová práce – návrh konkrétní vyučovací jednotky}
+\newcommand{\PraceAutor}{Ing. David Michalica}
+\newcommand{\PraceInstituce}{Vzdělávací institut pro Moravu, zařízení pro další vzdělávání pedagogických pracovníků a středisko služeb školám, příspěvková organizace}
+\newcommand{\PraceKurz}{Studium pedagogiky pro učitele}
+\newcommand{\PraceMesto}{Brno}   % nebo vaše město
+\newcommand{\PraceRok}{2026}
+
+%------------------------------------------------------------------------------
+% ZÁHLAVÍ A ZÁPATÍ
+%------------------------------------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\small\thepage}
+\fancyhead[RE]{\small\nouppercase{\leftmark}}
+\fancyhead[LO]{\small\nouppercase{\rightmark}}
+\renewcommand{\headrulewidth}{0.4pt}
+
+%------------------------------------------------------------------------------
+% ZAČÁTEK DOKUMENTU
+%------------------------------------------------------------------------------
+\begin{document}
+
+%==============================================================================
+% TITULNÍ STRANA
+%==============================================================================
+\begin{titlepage}
+  \begin{center}
+    \vspace*{10mm}
+
+    {\Large \PraceInstituce}\\[4mm]
+    %{\large \PraceKurz}\\ 
+
+    \vspace{30mm}
+
+    \includegraphics[width=0.35\textwidth]{logo.png}\\[10mm]
+    % Pokud nemáte logo, zakomentujte předchozí řádek
+
+    \vspace{10mm}
+
+    {\Huge \bfseries \PraceTitul}\\[8mm]
+
+    {\large ZÁVĚREČNÁ PRÁCE}
+
+    \vfill
+
+    \begin{flushleft}
+      \textbf{Autor:} \PraceAutor\\[2mm]
+      \textbf{Místo a rok:} \PraceMesto, \PraceRok
+    \end{flushleft}
+  \end{center}
+\end{titlepage}
+
+%==============================================================================
+% PRÁZDNÁ STRANA (pro dvoustranný tisk)
+%==============================================================================
+%\newpage\thispagestyle{empty}\mbox{}\newpage
+
+%==============================================================================
+% PROHLÁŠENÍ
+%==============================================================================
+\thispagestyle{plain}
+\chapter*{Prohlášení}
+\addcontentsline{toc}{chapter}{Prohlášení}
+
+Prohlašuji, že jsem tuto závěrečnou práci kurzu vypracoval samostatně s použitím odborné literatury a dalších informačních zdrojů, které jsou všechny citovány v práci a uvedeny v seznamu literatury. Souhlasím, aby moje práce byla archivována na VIM Brno, případně použita pro další
+studijní účely.
+
+Jako autor uvedené závěrečné práce dále prohlašuji, že v souvislosti s vytvořením
+této práce jsem neporušil autorská práva třetích osob, zejména jsem nezasáhl
+nedovoleným způsobem do cizích autorských práv osobnostních a jsem si plně vědom
+následků porušení ustanovení § 11 a následujících autorského zákona č. 121/2000 Sb.,
+včetně možných trestněprávních důsledků.
+
+\vspace{15mm}
+\noindent
+\PraceMesto, \PraceRok
+
+\vspace{15mm}
+\noindent
+\makebox[6cm]{\dotfill}\\
+{\small \PraceAutor}
+
+\newpage
+
+%==============================================================================
+% PODĚKOVÁNÍ (volitelné)
+%==============================================================================
+\thispagestyle{plain}
+\chapter*{Poděkování}
+\addcontentsline{toc}{chapter}{Poděkování}
+
+Rád bych poděkoval Ing. Pavlu Kameníkovi a PhDr. Mgr. Heleně Zelníčkové PhD. za odborné rady a vstřícnost při konzultacích. Dále děkuji všem, kteří mi poskytli podporu při zpracování této práce.
+
+\newpage
+
+%==============================================================================
+% ABSTRAKT
+%==============================================================================
+\thispagestyle{plain}
+\chapter*{Abstrakt}
+\addcontentsline{toc}{chapter}{Abstrakt}
+
+\noindent\textbf{Česky:}\\
+Práce se zaměřuje na začlenění skupinové práce do výuky odborných předmětů na středních školách s IT zaměřením. Na základě teoretických východisek kooperativního učení jsou navrženy konkrétní vyučovací jednotky pro předměty programování, počítačové sítě a operační systémy, včetně hodnoticích kritérií. Výstupem je metodická šablona přímo využitelná v pedagogické praxi.
+
+\vspace{8mm}
+\noindent\textbf{Klíčová slova:} skupinová práce, kooperativní učení, výuka programování, střední odborná škola, IT vzdělávání, vyučovací jednotka, metodický návrh, hodnocení žáků
+
+\vspace{15mm}
+
+\noindent\textbf{English:}\\
+This thesis focuses on integrating group work into vocational subjects at IT-oriented secondary schools. Drawing on cooperative learning theory, it proposes concrete lesson units for programming, computer networks and operating systems, complete with assessment criteria. The output is a methodological template ready for direct use in teaching practice.
+
+\vspace{8mm}
+\noindent\textbf{Keywords:} group work, cooperative learning, programming education, secondary vocational school, IT education, lesson unit, methodological design, student assessment
+
+\newpage
+
+%==============================================================================
+% OBSAH
+%==============================================================================
+\tableofcontents
+\newpage
+
+%==============================================================================
+% SEZNAM OBRÁZKŮ (pokud je relevantní)
+%==============================================================================
+\listoffigures
+\newpage
+
+%==============================================================================
+% SEZNAM TABULEK (pokud je relevantní)
+%==============================================================================
+\listoftables
+\newpage
+
+%==============================================================================
+% SEZNAM ZKRATEK (pokud je relevantní)
+%==============================================================================
+% \chapter*{Seznam zkratek}
+% \addcontentsline{toc}{chapter}{Seznam zkratek}
+% \begin{tabular}{ll}
+%   VIM  & Vzdělávací institut moderního vzdělávání \\
+%   VUT  & Vysoké učení technické v Brně \\
+% \end{tabular}
+% \newpage
+
+%==============================================================================
+% HLAVNÍ TEXT PRÁCE
+%==============================================================================
+%\pagenumbering{arabic}
+%\setcounter{page}{1}
+
+%------------------------------------------------------------------------------
+\input{KAPITOLY/kapitola_1_uvod}
+%------------------------------------------------------------------------------
+\input{KAPITOLY/kapitola_2}
+%------------------------------------------------------------------------------
+\input{KAPITOLY/kapitola_3}
+%------------------------------------------------------------------------------
+\input{KAPITOLY/kapitola_4_diskuse}
+%------------------------------------------------------------------------------
+\input{KAPITOLY/kapitola_5_zaver}
+%------------------------------------------------------------------------------
+
+%==============================================================================
+% LITERATURA
+%==============================================================================
+\printbibliography[title={Literatura}, heading=bibintoc]
+
+%==============================================================================
+% PŘÍLOHY
+%==============================================================================
+\appendix
+\include{PŘÍLOHY/Příloha A}
+\include{PŘÍLOHY/Příloha B}
+\include{PŘÍLOHY/Příloha C}
+\include{PŘÍLOHY/Příloha D}
+
+%==============================================================================
+\end{document}
+%==============================================================================

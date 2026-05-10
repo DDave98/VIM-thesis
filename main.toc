@@ -1,0 +1,74 @@
+\babel@toc {czech}{}\relax 
+\contentsline {chapter}{Prohlášení}{1}{chapter*.1}%
+\contentsline {chapter}{Poděkování}{2}{chapter*.2}%
+\contentsline {chapter}{Abstrakt}{3}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Úvod}{8}{chapter.1}%
+\contentsline {chapter}{\numberline {2}Teoretická část}{9}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Skupinová práce v~pedagogickém kontextu}{9}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Kooperativní učení a~teoretická východiska}{9}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Optimální velikost skupin}{10}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Hodnocení skupinové práce}{11}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Specifika skupinové práce v~IT výuce na SŠ}{11}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Agilní metodiky a~typické role v~IT týmu}{12}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Role v~agilním Scrum týmu}{13}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Výstupy a~nástroje skupinové práce}{15}{section.2.8}%
+\contentsline {subsection}{\numberline {2.8.1}Programování webových aplikací}{16}{subsection.2.8.1}%
+\contentsline {subsection}{\numberline {2.8.2}Operační systémy}{19}{subsection.2.8.2}%
+\contentsline {subsection}{\numberline {2.8.3}Informační sítě}{20}{subsection.2.8.3}%
+\contentsline {section}{\numberline {2.9}Omezení a~výzvy při využití skupinové práce }{21}{section.2.9}%
+\contentsline {chapter}{\numberline {3}Praktická část}{22}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Cíle a~metodika praktické části}{22}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Cílové otázky zkoumání}{22}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Cílová skupina a~prostředí realizace}{23}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Metodika realizace}{23}{subsection.3.1.3}%
+\contentsline {subsection}{\numberline {3.1.4}Vyhodnocení}{23}{subsection.3.1.4}%
+\contentsline {section}{\numberline {3.2}Návrh vyučovacích jednotek}{24}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Projekt 1 – Informační systém pro firmu}{24}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Projekt 2 – Konfigurace serverové infrastruktury}{27}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Projekt 3 – Návrh a konfigurace počítačové sítě}{30}{subsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4}Projekt 4 – Šifruj a~prolamuj}{33}{subsection.3.2.4}%
+\contentsline {chapter}{\numberline {4}Diskuse}{36}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Reflexe}{36}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Výsledky dotazníkového šetření}{36}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Souhrnné zhodnocení}{41}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Doporučení pro pedagogickou praxy}{41}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Před zahájením projektu}{42}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Během realizace projektu}{43}{subsection.4.4.2}%
+\contentsline {chapter}{\numberline {5}Závěr}{46}{chapter.5}%
+\contentsline {chapter}{Literatura}{48}{chapter*.55}%
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\babel@toc {czech}{}\relax 
+\contentsline {chapter}{\numberline {A}Hodnoticí rubrika projektu}{50}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Sebehodnoticí arch žáka}{60}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Ukázka pracovního listu pro skupinovou práci}{63}{appendix.C}%
+\contentsline {chapter}{\numberline {D}Ukázka vzorového řešení}{69}{appendix.D}%

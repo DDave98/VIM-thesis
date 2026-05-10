@@ -1,0 +1,88 @@
+\chapter{Praktická část}
+
+%--------------------------------------------------------------
+\section{Cíle a~metodika praktické části}
+%--------------------------------------------------------------
+
+Cílem praktické části této závěrečné práce je ověřit, zda lze skupinovou práci smysluplně a~efektivně začlenit do výuky odborných předmětů na střední škole s~IT zaměřením, a~navrhnout konkrétní metodické řešení, které může být přímo využito v~pedagogické praxi. Záměrem bylo nejen vytvořit funkční zadání skupinových projektů, ale také ověřit, zda navržená struktura rolí, výstupů a~hodnocení odpovídá reálným podmínkám výuky, časovým možnostem, technickému vybavení školy a~úrovni znalostí žáků příslušných ročníků.
+
+Praktická část navazuje na teoretická východiska kooperativního učení popsaná v~části druhé. Navržené projekty vycházejí z~Johnsonových pěti principů kooperativního učení \cite{johnson1989}, zejména z~principu pozitivní vzájemné závislosti, individuální odpovědnosti a~skupinové reflexe a~zároveň reflektují strukturu agilních týmů popsanou v~kapitole 2.5.1, kde jsou žákům přiděleny konkrétní role odpovídající reálné praxi v~IT sektoru \cite{scrumguide2020}.
+
+%--------------------------------------------------------------
+\subsection{Cílové otázky zkoumání}
+%--------------------------------------------------------------
+
+\begin{itemize}
+\item Lze skupinovou práci realizovat v~běžných podmínkách výuky odborných předmětů na střední škole, a~to při zachování standardní časové dotace předmětu?
+\item Pomáhá jasné přidělení rolí (frontend/backend vývojář, tester, dokumentátor) žákům lépe pochopit obsah učiva a~přirozeně se zapojit do skupinové práce?
+\item Jsou navržená zadání dostatečně náročná pro žáky příslušného ročníku, a~zároveň realizovatelná v~rámci dostupného technického vybavení školy?
+\item Jaký způsob hodnocení je pro skupinovou práci v~IT výuce nejvhodnější, aby zohlednil jak skupinový výsledek, tak individuální příspěvek každého žáka?
+\item Jaká jsou hlavní úskalí při zavádění skupinové práce do výuky a~jakými opatřeními je lze předcházet?
+\end{itemize}
+
+%--------------------------------------------------------------
+\noindent\subsection{Cílová skupina a~prostředí realizace}
+%--------------------------------------------------------------
+
+Navržené projekty jsou určeny pro žáky střední školy s~IT zaměřením, konkrétně pro následující ročníky a~předměty:
+
+\vspace{3mm}
+
+\begin{itemize}
+\item \textbf{2. ročník} - předmět Operační systémy (projekt Šifruj a~prolamuj)
+\item \textbf{3./4. ročník} - předmět Programování (projekt Informační systém firmy), 
+\item \textbf{3. ročník} - předmět Operační systémy (projekt Konfigurace školního serveru), 
+\item \textbf{3. ročník} - předmět Informační sítě (projekt Konfigurace firemní sítě) \\
+\end{itemize}
+
+Projekty jsou navrženy tak, aby byly realizovatelné ve standardně vybavené počítačové učebně s~přístupem k~internetu, školnímu serveru nebo virtualizačnímu prostředí a~nástrojům jako Cisco Packet Tracer, virtualbox, docker, draw.io, GitHub a~běžnému kancelářskému softwaru. Nevyžadují žádné speciální technické vybavení nad rámec toho, které je na středních odborných školách s~IT zaměřením běžně dostupné.
+
+%--------------------------------------------------------------
+\subsection{Metodika realizace}
+%--------------------------------------------------------------
+
+Každý projekt je strukturován podle jednotného schématu, které vychází z~doporučení popsané v~části \ref{sec:kooperativni_uceni} pro přípravu aktivizačních výukových metod a~z~principů agilního plánování, viz \ref{sec:agilni_metodika}:
+
+\vspace{3mm}
+
+\begin{enumerate}
+\item \textbf{Zadání a~příprava} - učitel představí projekt, vysvětlí role a~očekávané výstupy. Žáci si rozdělí role a~sestaví potřebné diagramy jako plán práce.
+\item \textbf{Realizace} - žáci pracují ve skupinách na přidělených úkolech. Učitel prochází třídou, sleduje průběh práce, poskytuje individuální konzultace a~zasahuje pouze tehdy, kdy je skupina skutečně zablokována.
+\item \textbf{Průběžná kontrola} - na konci každého vyučovacího bloku proběhne krátká skupinová reflexe (5 minut): co bylo hotovo, co zbývá, co brání postupu.
+\item \textbf{Prezentace výsledků} - každá skupina krátce představí svůj výstup ostatním. Prezentace trvá nejvýše 5–10 minut a~zahrnuje ukázku funkčního produktu a~stručný popis použitého řešení.
+\item \textbf{Hodnocení a~zpětná vazba} - učitel zhodnotí skupinový výsledek, každý žák vyplní sebehodnoticí arch a~arch vzájemného hodnocení členů skupiny. \\
+\end{enumerate}
+
+%--------------------------------------------------------------
+\subsection{Vyhodnocení} \label{sec:vyhodnoceni}
+%--------------------------------------------------------------
+
+Efektivita navržených projektů bude posuzována na základě tří zdrojů dat:
+Za prvé, \textbf{pozorování průběhu výuky}: učitel sleduje míru zapojení jednotlivých žáků, schopnost skupiny samostatně řešit problémy a~dodržování přidělených rolí. Pozorování je zaznamenáno formou krátkých poznámek po každém vyučovacím bloku.
+
+Za druhé, \textbf{hodnocení výstupů} (příloha \ref{app:rubrika}): kvalita odevzdaných projektů je posuzována podle předem stanové hodnoticí rubriky zahrnující funkčnost výsledného produktu, kvalitu kódu nebo konfigurace, úroveň dokumentace a~schopnost prezentovat vlastní řešení.
+
+Za třetí, \textbf{zpětná vazba žáků} (příloha \ref{app:sebehodnoceni}): po dokončení každého projektu žáci vyplní krátký anonymní dotazník zaměřený na jejich vnímání skupinové práce. Dotazník obsahuje otázky hodnocené na čtyřbodové škále (kladně / spíše kladně / spíše záporně / záporně) a~jednu otevřenou otázku. Sledované oblasti jsou:
+
+\vspace{3mm}
+
+\begin{itemize}
+\item Srozumitelnost zadání a~přidělených rolí
+\item Míra zapojení do skupinové práce
+\item Vnímaný přínos skupinové práce pro pochopení učiva
+\item Spravedlnost rozdělení práce ve skupině
+\item Přínos skupinové práce pro rozvoj praktických dovedností \\
+\end{itemize}
+
+Výsledky pozorování, hodnocení výstupů a~dotazníkového šetření budou shrnuty v~sekci \ref{sec:reflexe}, kde bude zhodnocen celkový přínos navržených projektů a~formulována doporučení pro pedagogy, kteří by chtěli skupinovou práci do své výuky zavést.
+
+%--------------------------------------------------------------
+\section{Návrh vyučovacích jednotek} \label{sec:vyucovaci_jednotky}
+%--------------------------------------------------------------
+
+Tato sekce představuje čtyři skupinové projekty navržené pro konkrétní předměty a~ročníky. Každý projekt je strukturován jednotně: cíl, cílová skupina, časová dotace, role ve skupině, zadání s~variantami, očekávané výstupy a~způsob hodnocení. Varianty zadání umožňují učiteli přidělit každé skupině odlišné téma, čímž se předchází opisování mezi skupinami a~zároveň vzniká prostor pro závěrečné srovnání různých přístupů k~řešení stejného typu úlohy.
+
+\input{SEKCE/projekt_1}
+\input{SEKCE/projekt_2}
+\input{SEKCE/projekt_3}
+\input{SEKCE/projekt_4}

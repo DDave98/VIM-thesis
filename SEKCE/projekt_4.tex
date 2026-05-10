@@ -1,0 +1,94 @@
+%--------------------------------------------------------------
+\subsection{Projekt 4 – Šifruj a~prolamuj} %(2. ročník, Kryptografie a~kryptoanalýza)}
+%--------------------------------------------------------------
+
+\subsubsection*{Cíl}
+Cílem projektu je prakticky si vyzkoušet princip symetrické kryptografie
+ze dvou perspektiv — jako kryptograf navrhující a~implementující šifrovací
+schéma a~jako kryptoanalytik pokoušející se toto schéma prolomit. Projekt
+rozvíjí analytické myšlení, schopnost systematické práce s daty a~pochopení
+vztahu mezi složitostí šifry a~její bezpečností.
+
+\subsubsection*{Cílová skupina}
+Žáci 2. ročníku, předmět Operační systémy. Předpokládaná znalost klasických šifer (substituční, transpoziční, aj.) a~základů frekvenční analýzy.
+
+\subsubsection*{Časová dotace}
+\noindent 4 vyučovací hodiny (2 dvouhodinové bloky).
+
+\begin{itemize}
+  \item \textbf{Blok 1} – Návrh a~implementace šifrovacího schématu,
+    zašifrování textu, předání soupeřské skupině.
+  \item \textbf{Blok 2} – Kryptoanalýza zprávy od soupeřské skupiny,
+    sepsání zprávy, závěrečná diskuse.
+\end{itemize}
+
+\subsubsection*{Role ve skupině}
+
+\begin{table}[h]
+  \centering
+  \caption{Role ve skupině – Projekt 5}
+  \source{Zdroj: vlastní příprava}
+  \label{tab:role_p5}
+  \begin{tabular}{p{3.5cm}p{9.5cm}}
+    \toprule
+    \textbf{Role} & \textbf{Náplň} \\
+    \midrule
+    Kryptograf &
+      Navrhuje šifrovací schéma (kombinace šifer), implementuje
+      šifrování zvoleného textu a~připravuje šifrovanou zprávu
+      pro soupeřskou skupinu. \\
+      \midrule
+    Kryptoanalytik &
+      Provádí systematickou analýzu zprávy od soupeřské skupiny —
+      frekvenční analýzu, analýzu vzorů, zkoušení různých přístupů.
+      Dokumentuje postup útoku. \\
+      \midrule
+    Dokumentátor &
+      Sepisuje zprávu o zvoleném šifrovacím schématu, jeho silných
+      a~slabých stránkách, a~zprávu o průběhu kryptoanalytického útoku.
+      Připravuje závěrečnou prezentaci. \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsubsection*{Varianty zadání}
+
+Každá skupina zašifruje jeden ze čtyř připravených textů (přiřazení
+provede vyučující losováním). Šifrovací schéma skupina navrhne sama
+s jedním omezením: musí použít kombinaci minimálně dvou různých klasických
+šifer.
+
+\vspace{3mm}
+
+\begin{enumerate}
+  \item Úryvek z Českého národního obrození (cca 150 slov) —
+    text s typickou českou frekvenční distribucí písmen.
+  \item Technický text (popis síťového protokolu, cca 150 slov) —
+    text s vysokým výskytem odborné terminologie a~anglicismů.
+  \item Literární text (úryvek z klasické české literatury, cca
+    150 slov) — text s bohatou slovní zásobou.
+  \item Fiktivní zpravodajská zpráva (cca 150 slov) — text
+    s krátkými větami a~vysokou frekvencí běžných slov.
+\end{enumerate}
+
+\vspace{3mm}
+
+\noindent Po odevzdání šifrovaných zpráv si skupiny zprávy navzájem
+vymění (skupina A dostane zprávu skupiny B a~naopak) a~pokoušejí se
+je prolomit. Na závěr každá skupina představí své šifrovací schéma
+i průběh kryptoanalytického útoku.
+
+\subsubsection*{Povinné výstupy skupiny}
+\begin{itemize}
+  \item Popis vlastního šifrovacího schématu (použité šifry, klíče,
+    postup šifrování).
+  \item Šifrovaný text předaný soupeřské skupině.
+  \item Zpráva o kryptoanalytickém útoku (co bylo zkoušeno, co
+    fungovalo, jak dlouho trvalo prolomení).
+  \item Závěrečná reflexe: která šifra odolala nejdéle a~proč,
+    jaké jsou slabiny klasických šifer.
+  \item Krátká prezentace (5 minut).
+\end{itemize}
+
+\subsubsection*{Způsob hodnocení}
+U tohoto projektu hodnocení závisí na kvalitě šifrovacího schématu a~správnost implementace (40 bodů), průběh a~dokumentace kryptoanalýzy (35 bodů), prezentace a~reflexe (25 bodů).

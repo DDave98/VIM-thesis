@@ -1,0 +1,351 @@
+%==============================================================================
+% PŘÍLOHY – Hodnoticí rubrika a sebehodnoticí arch
+% Vložte do hlavního dokumentu pomocí \input{prilohy_hodnoceni}
+% nebo zkopírujte jednotlivé kapitoly do sekce \appendix
+%==============================================================================
+
+% Potřebné balíčky (přidejte do preambule hlavního dokumentu, pokud tam nejsou):
+% \usepackage{booktabs}
+% \usepackage{array}
+% \usepackage{longtable}
+% \usepackage{multirow}
+% \usepackage{xcolor}
+% \usepackage{colortbl}
+% \usepackage{enumitem}
+% \usepackage{geometry}
+% \usepackage{pdflscape}   % pro landscape stránky
+
+%------------------------------------------------------------------------------
+% PŘÍLOHA A – Hodnoticí rubrika skupinového projektu
+%------------------------------------------------------------------------------
+\chapter{Hodnoticí rubrika projektu} \label{app:rubrika}
+
+Níže uvedená rubrika slouží k hodnocení skupinových projektů ve výuce odborných
+IT předmětů. Celkový počet bodů je \textbf{100}. Výsledná známka se určuje
+podle následující stupnice:
+
+\begin{center}
+\begin{tabular}{cc}
+  \toprule
+  \textbf{Body} & \textbf{Známka} \\
+  \midrule
+  91–100 & 1 (výborně) \\
+  76–90  & 2 (chvalitebně) \\
+  61–75  & 3 (dobře) \\
+  46–60  & 4 (dostatečně) \\
+  0–45   & 5 (nedostatečně) \\
+  \bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{6mm}
+
+%-------------------------------------------------
+% OBLAST 1 – Funkčnost
+%-------------------------------------------------
+\noindent\textbf{Oblast 1: Funkčnost výsledného produktu (40 bodů)}
+
+\vspace{2mm}
+\noindent Každé z pěti kritérií je hodnoceno na škále 1–4 body (max. 20 bodů).
+Výsledek se násobí dvěma (max. 40 bodů). Funkčnost výsledného produktu tvoří největší část celkového hodnocení, protože právě schopnost skupiny dodat funkční a technicky správné řešení je
+hlavním cílem každého projektového zadání. Tato oblast hodnotí, zda produkt splňuje všechny zadané požadavky, zda funguje bez chyb při standardním testování a zda je technické řešení zvoleno vhodně a efektivně. Důraz je kladen také na to, aby skupina svůj produkt aktivně otestovala a výsledky
+testování doložila formou testovacího protokolu. Testování je nedílnou součástí vývojového procesu, nikoli volitelným doplňkem.
+
+\vspace{3mm}
+
+\begin{landscape}
+\begin{longtable}{p{3.8cm}p{3.5cm}p{3.5cm}p{3.5cm}p{3.5cm}}
+  \toprule
+  \textbf{Kritérium} &
+  \textbf{Výborně (4~b.)} &
+  \textbf{Dobře (3~b.)} &
+  \textbf{Dostatečně (2~b.)} &
+  \textbf{Nedostatečně (1~b.)} \\
+  \midrule
+  \endhead
+
+  Splnění zadání &
+  Všechny požadavky splněny bez výhrad &
+  Většina požadavků splněna, drobné nedostatky &
+  Část požadavků nesplněna, produkt částečně funkční &
+  Zadání nesplněno, produkt nefunkční \\
+  \midrule
+
+  Funkčnost bez chyb &
+  Produkt funguje bez chyb při testování &
+  Drobné chyby, které nebrání používání &
+  Chyby omezující funkčnost &
+  Produkt nejde spustit nebo je zcela nefunkční \\
+  \midrule
+
+  Správnost technického řešení &
+  Řešení je technicky správné a efektivní &
+  Řešení funkční, ale suboptimální &
+  Řešení funkční s výraznými nedostatky &
+  Řešení technicky nesprávné \\
+  \midrule
+
+  Testování a ověření funkčnosti &
+  Skupina prokáže testování a doloží protokol &
+  Testování provedeno, protokol neúplný &
+  Testování částečné, bez dokumentace &
+  Testování neprovedeno \\
+  \midrule
+
+  Obtížnost zvoleného řešení &
+  Řešení přesahuje minimální požadavky &
+  Řešení splňuje požadavky na standardní úrovni &
+  Řešení na hranici minimálních požadavků &
+  Řešení výrazně pod úrovní požadavků \\
+  \bottomrule
+
+\end{longtable}
+\end{landscape}
+
+\vspace{4mm}
+
+%-------------------------------------------------
+% OBLAST 2 – Kvalita kódu
+%-------------------------------------------------
+\noindent\textbf{Oblast 2: Kvalita kódu / konfigurace (25 bodů)}
+
+\vspace{2mm}
+\noindent Každé z pěti kritérií je hodnoceno na škále 1–5 bodů (max. 25 bodů). Kvalita kódu nebo konfigurace vypovídá o tom, do jaké míry skupina přistupuje ke své práci profesionálně. Tedy nejen zda výsledek funguje, ale také zda je udržovatelný, čitelný a bezpečný. V reálné IT praxi je kód, který funguje, ale je nečitelný a bez komentářů, považován za technický dluh, který způsobuje problémy při dalším rozvoji projektu. Proto tato oblast hodnotí přehlednost a konzistenci kódu, smysluplnost komentářů, dodržování dohodnutých konvencí pojmenování a struktury souborů, základní ošetření vstupů a chybových stavů a správné využití verzovacího systému Git. Pravidelné commity
+s popisnými zprávami jsou v profesním prostředí standardem, který žáky přirozeně vedeme k dodržování již ve výuce.
+
+\vspace{3mm}
+
+\begin{landscape}
+\begin{longtable}{p{3.2cm}p{2.8cm}p{2.8cm}p{2.8cm}p{2.8cm}p{2.8cm}}
+  \toprule
+  \textbf{Kritérium} &
+  \textbf{Výborně (5~b.)} &
+  \textbf{Dobře (4~b.)} &
+  \textbf{Dostatečně (3~b.)} &
+  \textbf{Slabě (2~b.)} &
+  \textbf{Nedostatečně (1~b.)} \\
+  \midrule
+  \endhead
+
+  Přehlednost a čitelnost &
+  Kód přehledný, konzistentní formátování, smysluplná pojmenování &
+  Většinou přehledný, drobné nesrovnalosti &
+  Místy nepřehledný, nekonzistentní &
+  Obtížně čitelný &
+  Nečitelný, bez struktury \\
+  \midrule
+
+  Komentáře v kódu &
+  Klíčové části okomentovány srozumitelně &
+  Komentáře přítomny, místy nedostatečné &
+  Komentáře jen u části kódu &
+  Komentáře minimální &
+  Bez komentářů \\
+  \midrule
+
+  Dodržení konvencí &
+  Plně dodrženy dohodnuté konvence (pojmenování, struktura souborů) &
+  Převážně dodrženy &
+  Částečně dodrženy &
+  Převážně nedodrženy &
+  Konvence ignorovány \\
+  \midrule
+
+  Bezpečnost a robustnost &
+  Ošetřeny vstupy, chyby zachyceny, bez zjevných zranitelností &
+  Většina bezpečnostních aspektů ošetřena &
+  Základní ošetření, zjevné nedostatky &
+  Minimální ošetření &
+  Bez jakéhokoli ošetření \\
+  \midrule
+
+  Verzování (Git) &
+  Pravidelné commity s popisnými zprávami, větvení &
+  Commity pravidelné, zprávy stručné &
+  Commity nepravidelné &
+  Jen finální commit &
+  Repozitář nepoužit \\
+  \bottomrule
+
+\end{longtable}
+\end{landscape}
+
+\vspace{4mm}
+
+%-------------------------------------------------
+% OBLAST 3 – Dokumentace
+%-------------------------------------------------
+\noindent\textbf{Oblast 3: Dokumentace (20 bodů)}
+
+\vspace{2mm}
+\noindent Každé ze čtyř kritérií je hodnoceno na škále 1–4 body (max. 16 bodů).
+Za nadstandardní zpracování lze udělit až 4 bonusové body. Technická dokumentace je v praxi IT projektů stejně důležitá jako samotný funkční produkt. Bez kvalitní dokumentace nelze projekt předat dalšímu vývojáři, nasadit do produkčního prostředí ani zpětně ověřit, jak bylo řešení navrženo. Fowler \cite{fowler2018} označuje dobrou dokumentaci za součást profesionálního přístupu k vývoji softwaru, nikoliv za volitelný doplněk. V rámci skupinové práce dokumentace plní navíc didaktickou funkci — žák, který je schopen srozumitelně popsat vlastní technické řešení, prokazuje
+hlubší porozumění dané problematice než žák, který zvládne pouze implementaci. Hodnocena je úplnost dokumentace, její srozumitelnost a logická struktura, přítomnost a správnost diagramů a vizualizací (ER diagramy, síťové topologie, WBS diagramy) a technická správnost všech uvedených informací.
+
+\vspace{3mm}
+
+\begin{landscape}
+\begin{longtable}{p{3.8cm}p{3.5cm}p{3.5cm}p{3.5cm}p{3.5cm}}
+  \toprule
+  \textbf{Kritérium} &
+  \textbf{Výborně (4~b.)} &
+  \textbf{Dobře (3~b.)} &
+  \textbf{Dostatečně (2~b.)} &
+  \textbf{Nedostatečně (1~b.)} \\
+  \midrule
+  \endhead
+
+  Úplnost dokumentace &
+  Dokumentace pokrývá všechny požadované části &
+  Většina částí pokryta, drobné mezery &
+  Dokumentace neúplná &
+  Dokumentace chybí nebo je jen formální \\
+  \midrule
+
+  Srozumitelnost &
+  Dokumentace je jasná, logicky strukturovaná &
+  Převážně srozumitelná, místy nejasná &
+  Místy srozumitelná, časté nejasnosti &
+  Nesrozumitelná \\
+  \midrule
+
+  Diagramy a vizualizace &
+  Diagramy přítomny, správně provedeny, odpovídají realitě &
+  Diagramy přítomny s drobnými chybami &
+  Diagramy přítomny, ale nepřesné nebo neúplné &
+  Diagramy chybí \\
+  \midrule
+
+  Technická správnost &
+  Vše technicky správně popsáno &
+  Převážně správně &
+  Část informací chybná nebo zavádějící &
+  Technicky nesprávná dokumentace \\
+  \bottomrule
+
+\end{longtable}
+\end{landscape}
+
+\vspace{4mm}
+
+%-------------------------------------------------
+% OBLAST 4 – Prezentace
+%-------------------------------------------------
+\noindent\textbf{Oblast 4: Prezentace výsledků (15 bodů)}
+
+\vspace{2mm}
+\noindent Každé ze tří kritérií je hodnoceno na škále 1–5 bodů (max. 15 bodů). Schopnost prezentovat vlastní technické řešení srozumitelně a sebejistě je klíčovou profesní dovedností, která se v IT praxi uplatňuje při předávání projektů zákazníkům, při interních code review nebo při
+představování výsledků práce týmu vedení firmy. Prezentace skupinového projektu proto není jen formálním zakončením práce, ale příležitostí k rozvoji komunikačních a prezentačních dovedností. Hodnoceno je, zda skupina v rámci prezentace srozumitelně vysvětlila postup řešení, ukázala funkční produkt a dokázala reflektovat výzvy, se kterými se během práce setkala. Důležitým kritériem je také schopnost odpovídat na doplňující otázky, která prověřuje skutečné porozumění řešení — nikoli pouze schopnost přečíst připravený scénář. Rovnoměrné zapojení všech členů skupiny do prezentace zároveň reflektuje míru jejich zapojení do celého projektu.
+
+\vspace{3mm}
+
+\begin{landscape}
+\begin{longtable}{p{3.2cm}p{2.8cm}p{2.8cm}p{2.8cm}p{2.8cm}p{2.8cm}}
+  \toprule
+  \textbf{Kritérium} &
+  \textbf{Výborně (5~b.)} &
+  \textbf{Dobře (4~b.)} &
+  \textbf{Dostatečně (3~b.)} &
+  \textbf{Slabě (2~b.)} &
+  \textbf{Nedostatečně (1~b.)} \\
+  \midrule
+  \endhead
+
+  Obsah prezentace &
+  Jasně vysvětlen postup, řešení i výzvy, ukázka funkčního produktu &
+  Prezentace obsahuje vše, ale povrchně &
+  Prezentace neúplná, chybí ukázka &
+  Prezentace pouze formální &
+  Prezentace neprovedena \\
+  \midrule
+
+  Schopnost odpovídat na otázky &
+  Skupina odpovídá sebejistě a správně &
+  Odpovědi správné, ale nejisté &
+  Odpovědi částečné &
+  Skupina neodpovídá nebo odpovídá chybně &
+  Skupina odmítá odpovídat \\
+  \midrule
+
+  Rovnoměrné zapojení skupiny &
+  Všichni členové aktivně prezentují &
+  Většina členů aktivní &
+  Prezentuje jen část skupiny &
+  Prezentuje jeden člen &
+  Prezentace chybí \\
+  \bottomrule
+
+\end{longtable}
+\end{landscape}
+
+\vspace{4mm}
+
+%-------------------------------------------------
+% OBLAST 5 – Vzájemné hodnocení
+%-------------------------------------------------
+\noindent\textbf{Oblast 5: Vzájemné hodnocení členů skupiny (10 bodů)}
+
+\vspace{2mm}
+\noindent Každý žák hodnotí ostatní členy skupiny na škále 1–5 ve dvou
+oblastech. Výsledné skóre je průměrem hodnocení od ostatních členů skupiny.
+Tato složka je \textbf{individuální} — každý žák může obdržet jiný počet bodů
+i při stejném skupinovém výsledku. \\
+
+\vspace{3mm}
+
+\begin{center}
+\begin{tabular}{p{3cm}p{3cm}p{3cm}p{3cm}}
+  \toprule
+  \textbf{Kritérium} &
+  \textbf{5 - výborně} &
+  \textbf{3 - dostatečně} &
+  \textbf{1 - nedostatečně} \\
+  \midrule
+  Aktivní zapojení do práce &
+  Pracoval/a soustavně po celou dobu &
+  Pracoval/a nepravidelně &
+  Zapojoval/a se minimálně \\
+  \midrule
+  Plnění přidělené role &
+  Roli plnil/a zodpovědně a kvalitně &
+  Roli plnil/a částečně &
+  Roli neplnil/a \\
+  \bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{9mm}
+
+%-------------------------------------------------
+% SOUHRNNÁ TABULKA BODŮ
+%-------------------------------------------------
+\noindent\textbf{Souhrnná tabulka bodů}
+
+\vspace{3mm}
+
+\begin{center}
+\begin{tabular}{lcc}
+  \toprule
+  \textbf{Oblast hodnocení} & \textbf{Max. bodů} & \textbf{Uděleno bodů} \\
+  \midrule
+  1. Funkčnost výsledného produktu  & 40 & \dotfill \\
+  2. Kvalita kódu / konfigurace      & 25 & \dotfill \\
+  3. Dokumentace                     & 20 & \dotfill \\
+  4. Prezentace výsledků             & 15 & \dotfill \\
+  5. Vzájemné hodnocení (individuální) & 10 & \dotfill \\
+  \midrule
+  \textbf{Celkem}                    & \textbf{110*} & \dotfill \\
+  \bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{6mm}
+
+\noindent{\small * Oblast 5 je individuální složka. Výsledné hodnocení
+skupiny vychází z oblastí 1–4 (max. 100 bodů), individuální výsledek žáka
+se upraví o skóre vzájemného hodnocení (±\,5 bodů od skupinového průměru).}
+
+\vspace{8mm}
+\noindent Hodnotil/a: \dotfill \hspace{1cm} Datum: \dotfill
+
+\newpage

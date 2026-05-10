@@ -1,0 +1,766 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{manak2003}{book}{}
+      \name{author}{2}{}{%
+        {{hash=e46a3fe34c6e976acdde1208b2d487dd}{%
+           family={Maňák},
+           familyi={M\bibinitperiod},
+           given={Josef},
+           giveni={J\bibinitperiod}}}%
+        {{hash=d150aa0e7ecd02c6ec65aa913f2a0811}{%
+           family={Švec},
+           familyi={Š\bibinitperiod},
+           given={Vlastimil},
+           giveni={V\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {czech}%
+      }
+      \list{location}{1}{%
+        {Brno}%
+      }
+      \list{publisher}{1}{%
+        {Paido}%
+      }
+      \strng{namehash}{8ebd13186c3ed527d5de4814623a1ccd}
+      \strng{fullhash}{8ebd13186c3ed527d5de4814623a1ccd}
+      \strng{bibnamehash}{8ebd13186c3ed527d5de4814623a1ccd}
+      \strng{authorbibnamehash}{8ebd13186c3ed527d5de4814623a1ccd}
+      \strng{authornamehash}{8ebd13186c3ed527d5de4814623a1ccd}
+      \strng{authorfullhash}{8ebd13186c3ed527d5de4814623a1ccd}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{80-7315-039-5}
+      \field{title}{Výukové metody}
+      \field{year}{2003}
+    \endentry
+    \entry{kasikova2004}{book}{}
+      \name{author}{1}{}{%
+        {{hash=a2647bbe97288a588c97881777e0b77b}{%
+           family={Kasíková},
+           familyi={K\bibinitperiod},
+           given={Hana},
+           giveni={H\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {czech}%
+      }
+      \list{location}{1}{%
+        {Praha}%
+      }
+      \list{publisher}{1}{%
+        {Karolinum}%
+      }
+      \strng{namehash}{a2647bbe97288a588c97881777e0b77b}
+      \strng{fullhash}{a2647bbe97288a588c97881777e0b77b}
+      \strng{bibnamehash}{a2647bbe97288a588c97881777e0b77b}
+      \strng{authorbibnamehash}{a2647bbe97288a588c97881777e0b77b}
+      \strng{authornamehash}{a2647bbe97288a588c97881777e0b77b}
+      \strng{authorfullhash}{a2647bbe97288a588c97881777e0b77b}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{80-246-0192-3}
+      \field{title}{Kooperativní učení a vyučování: Teoretické a praktické problémy}
+      \field{year}{2004}
+    \endentry
+    \entry{johnson1989}{article}{}
+      \name{author}{2}{}{%
+        {{hash=16a4b0a311dad00a74757a8e02e6f524}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={David\bibnamedelima W.},
+           giveni={D\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=5e83cfa7d63338fb766e782b77255536}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Roger\bibnamedelima T.},
+           giveni={R\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {english}%
+      }
+      \list{location}{1}{%
+        {Edina, MN}%
+      }
+      \strng{namehash}{b6c3c03f12225e7c653ad1d12c2fc00b}
+      \strng{fullhash}{b6c3c03f12225e7c653ad1d12c2fc00b}
+      \strng{bibnamehash}{b6c3c03f12225e7c653ad1d12c2fc00b}
+      \strng{authorbibnamehash}{b6c3c03f12225e7c653ad1d12c2fc00b}
+      \strng{authornamehash}{b6c3c03f12225e7c653ad1d12c2fc00b}
+      \strng{authorfullhash}{b6c3c03f12225e7c653ad1d12c2fc00b}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Interaction Book Company}
+      \field{title}{Cooperation and Competition: Theory and Research}
+      \field{year}{1989}
+    \endentry
+    \entry{johnson1994}{book}{}
+      \name{author}{3}{}{%
+        {{hash=16a4b0a311dad00a74757a8e02e6f524}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={David\bibnamedelima W.},
+           giveni={D\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=5e83cfa7d63338fb766e782b77255536}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Roger\bibnamedelima T.},
+           giveni={R\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=7e4d98456177ad11cd338d2a65fc0f23}{%
+           family={Holubec},
+           familyi={H\bibinitperiod},
+           given={Edythe\bibnamedelima Johnson},
+           giveni={E\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {english}%
+      }
+      \list{location}{1}{%
+        {Alexandria}%
+      }
+      \list{publisher}{2}{%
+        {Association for Supervision}%
+        {Curriculum Development}%
+      }
+      \strng{namehash}{f0805aa1ca46fe4d8e6c76999e64a02d}
+      \strng{fullhash}{f0805aa1ca46fe4d8e6c76999e64a02d}
+      \strng{bibnamehash}{f0805aa1ca46fe4d8e6c76999e64a02d}
+      \strng{authorbibnamehash}{f0805aa1ca46fe4d8e6c76999e64a02d}
+      \strng{authornamehash}{f0805aa1ca46fe4d8e6c76999e64a02d}
+      \strng{authorfullhash}{f0805aa1ca46fe4d8e6c76999e64a02d}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{0-87120-227-1}
+      \field{title}{The New Circles of Learning: Cooperation in the Classroom and School}
+      \field{year}{1994}
+    \endentry
+    \entry{slavin2014}{article}{}
+      \name{author}{1}{}{%
+        {{hash=94c7521194951227389b58e04d837b85}{%
+           family={Slavin},
+           familyi={S\bibinitperiod},
+           given={Robert\bibnamedelima E.},
+           giveni={R\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {english}%
+      }
+      \strng{namehash}{94c7521194951227389b58e04d837b85}
+      \strng{fullhash}{94c7521194951227389b58e04d837b85}
+      \strng{bibnamehash}{94c7521194951227389b58e04d837b85}
+      \strng{authorbibnamehash}{94c7521194951227389b58e04d837b85}
+      \strng{authornamehash}{94c7521194951227389b58e04d837b85}
+      \strng{authorfullhash}{94c7521194951227389b58e04d837b85}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Anales de Psicología}
+      \field{number}{3}
+      \field{title}{Cooperative learning and academic achievement: Why does groupwork work?}
+      \field{volume}{30}
+      \field{year}{2014}
+      \field{pages}{785\bibrangedash 791}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.6018/analesps.30.3.201201
+      \endverb
+    \endentry
+    \entry{hermochova2005}{book}{}
+      \name{author}{1}{}{%
+        {{hash=00bbcd199cdf85216ca9438fdd6107ba}{%
+           family={Hermochová},
+           familyi={H\bibinitperiod},
+           given={Soňa},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {czech}%
+      }
+      \list{location}{1}{%
+        {Kladno}%
+      }
+      \list{publisher}{1}{%
+        {AISIS}%
+      }
+      \strng{namehash}{00bbcd199cdf85216ca9438fdd6107ba}
+      \strng{fullhash}{00bbcd199cdf85216ca9438fdd6107ba}
+      \strng{bibnamehash}{00bbcd199cdf85216ca9438fdd6107ba}
+      \strng{authorbibnamehash}{00bbcd199cdf85216ca9438fdd6107ba}
+      \strng{authornamehash}{00bbcd199cdf85216ca9438fdd6107ba}
+      \strng{authorfullhash}{00bbcd199cdf85216ca9438fdd6107ba}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{80-239-5612-4}
+      \field{title}{Skupinová dynamika ve školní třídě}
+      \field{year}{2005}
+    \endentry
+    \entry{sediva2007}{online}{}
+      \name{author}{1}{}{%
+        {{hash=613e2e74d456b0c2147b85419b86387d}{%
+           family={Šedivá},
+           familyi={Š\bibinitperiod},
+           given={Věra},
+           giveni={V\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {czech}%
+      }
+      \strng{namehash}{613e2e74d456b0c2147b85419b86387d}
+      \strng{fullhash}{613e2e74d456b0c2147b85419b86387d}
+      \strng{bibnamehash}{613e2e74d456b0c2147b85419b86387d}
+      \strng{authorbibnamehash}{613e2e74d456b0c2147b85419b86387d}
+      \strng{authornamehash}{613e2e74d456b0c2147b85419b86387d}
+      \strng{authorfullhash}{613e2e74d456b0c2147b85419b86387d}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Metodika skupinové práce a její hodnocení u žáků střední školy}
+      \field{urlday}{1}
+      \field{urlmonth}{1}
+      \field{urlyear}{2025}
+      \field{year}{2007}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://clanky.rvp.cz/clanek/k/g/1218/METODIKA-SKUPINOVE-PRACE-A-JEJI-HODNOCENI-U-ZAKU-STREDNI-SKOLY.html
+      \endverb
+      \verb{url}
+      \verb https://clanky.rvp.cz/clanek/k/g/1218/METODIKA-SKUPINOVE-PRACE-A-JEJI-HODNOCENI-U-ZAKU-STREDNI-SKOLY.html
+      \endverb
+    \endentry
+    \entry{agilemanifesto2001}{online}{}
+      \name{author}{17}{}{%
+        {{hash=c5dcbe71f60a8d55caa11fe1493614d0}{%
+           family={Beck},
+           familyi={B\bibinitperiod},
+           given={Kent},
+           giveni={K\bibinitperiod}}}%
+        {{hash=b081a82bcbc247aeb2a2ca9ae72f9566}{%
+           family={Beedle},
+           familyi={B\bibinitperiod},
+           given={Mike},
+           giveni={M\bibinitperiod}}}%
+        {{hash=a3d49db7c8b6de036095a80d96ee1461}{%
+           family={Bennekum},
+           familyi={B\bibinitperiod},
+           given={Arie},
+           giveni={A\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+        {{hash=c1e5acec4259bb4c17ca1a00866f32e1}{%
+           family={Cockburn},
+           familyi={C\bibinitperiod},
+           given={Alistair},
+           giveni={A\bibinitperiod}}}%
+        {{hash=dc98036d5d01f88b9fdd0b5ff2bc8a2d}{%
+           family={Cunningham},
+           familyi={C\bibinitperiod},
+           given={Ward},
+           giveni={W\bibinitperiod}}}%
+        {{hash=312ac886938a9b2be4f8eb607567fe4c}{%
+           family={Fowler},
+           familyi={F\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod}}}%
+        {{hash=61bdeb09cfbfab0465639014ab3b69be}{%
+           family={Grenning},
+           familyi={G\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod}}}%
+        {{hash=bae406ad0a87e2f65be045fff38c80ad}{%
+           family={Highsmith},
+           familyi={H\bibinitperiod},
+           given={Jim},
+           giveni={J\bibinitperiod}}}%
+        {{hash=10383d05f32f2a21518b493a3c546e5c}{%
+           family={Hunt},
+           familyi={H\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod}}}%
+        {{hash=3673ee61a410ba25401f2aeaf593748a}{%
+           family={Jeffries},
+           familyi={J\bibinitperiod},
+           given={Ron},
+           giveni={R\bibinitperiod}}}%
+        {{hash=0dd621758d63b6f0b80fb66db4c3f61e}{%
+           family={Kern},
+           familyi={K\bibinitperiod},
+           given={Jon},
+           giveni={J\bibinitperiod}}}%
+        {{hash=f520225da3039cab062eedb1e4ddc8d0}{%
+           family={Marick},
+           familyi={M\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod}}}%
+        {{hash=6f41df64eb0dc4855be70172368604c2}{%
+           family={Martin},
+           familyi={M\bibinitperiod},
+           given={Robert\bibnamedelima C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=6ec958c6516fd90847b3266799d82f77}{%
+           family={Mellor},
+           familyi={M\bibinitperiod},
+           given={Steve},
+           giveni={S\bibinitperiod}}}%
+        {{hash=ee6f08fcba839e09471a0bc69152b6a5}{%
+           family={Schwaber},
+           familyi={S\bibinitperiod},
+           given={Ken},
+           giveni={K\bibinitperiod}}}%
+        {{hash=6e3f26f6f816a26c6ab36bc7a899bcde}{%
+           family={Sutherland},
+           familyi={S\bibinitperiod},
+           given={Jeff},
+           giveni={J\bibinitperiod}}}%
+        {{hash=eb92fc3e1bc50392c9349cc38124af4c}{%
+           family={Thomas},
+           familyi={T\bibinitperiod},
+           given={Dave},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {english}%
+      }
+      \strng{namehash}{6319ce73345b9ed5d04efa6747044498}
+      \strng{fullhash}{6319ce73345b9ed5d04efa6747044498}
+      \strng{bibnamehash}{6319ce73345b9ed5d04efa6747044498}
+      \strng{authorbibnamehash}{6319ce73345b9ed5d04efa6747044498}
+      \strng{authornamehash}{6319ce73345b9ed5d04efa6747044498}
+      \strng{authorfullhash}{6319ce73345b9ed5d04efa6747044498}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Manifesto for Agile Software Development}
+      \field{urlday}{1}
+      \field{urlmonth}{1}
+      \field{urlyear}{2025}
+      \field{year}{2001}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://agilemanifesto.org
+      \endverb
+      \verb{url}
+      \verb https://agilemanifesto.org
+      \endverb
+    \endentry
+    \entry{buchalcevova2009}{book}{}
+      \name{author}{1}{}{%
+        {{hash=aa8fc83cfb12d4343b2395b4daba178c}{%
+           family={Buchalcevová},
+           familyi={B\bibinitperiod},
+           given={Alena},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {czech}%
+      }
+      \list{location}{1}{%
+        {Praha}%
+      }
+      \list{publisher}{1}{%
+        {Oeconomica}%
+      }
+      \strng{namehash}{aa8fc83cfb12d4343b2395b4daba178c}
+      \strng{fullhash}{aa8fc83cfb12d4343b2395b4daba178c}
+      \strng{bibnamehash}{aa8fc83cfb12d4343b2395b4daba178c}
+      \strng{authorbibnamehash}{aa8fc83cfb12d4343b2395b4daba178c}
+      \strng{authornamehash}{aa8fc83cfb12d4343b2395b4daba178c}
+      \strng{authorfullhash}{aa8fc83cfb12d4343b2395b4daba178c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-80-245-1248-3}
+      \field{title}{Metodiky vývoje a správy informačních systémů}
+      \field{year}{2009}
+    \endentry
+    \entry{scrumguide2020}{online}{}
+      \name{author}{2}{}{%
+        {{hash=ee6f08fcba839e09471a0bc69152b6a5}{%
+           family={Schwaber},
+           familyi={S\bibinitperiod},
+           given={Ken},
+           giveni={K\bibinitperiod}}}%
+        {{hash=6e3f26f6f816a26c6ab36bc7a899bcde}{%
+           family={Sutherland},
+           familyi={S\bibinitperiod},
+           given={Jeff},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {english}%
+      }
+      \strng{namehash}{303ea1dc92fd8c772eac56316b2074ef}
+      \strng{fullhash}{303ea1dc92fd8c772eac56316b2074ef}
+      \strng{bibnamehash}{303ea1dc92fd8c772eac56316b2074ef}
+      \strng{authorbibnamehash}{303ea1dc92fd8c772eac56316b2074ef}
+      \strng{authornamehash}{303ea1dc92fd8c772eac56316b2074ef}
+      \strng{authorfullhash}{303ea1dc92fd8c772eac56316b2074ef}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Scrum Guide: The Definitive Guide to Scrum}
+      \field{urlday}{1}
+      \field{urlmonth}{1}
+      \field{urlyear}{2025}
+      \field{year}{2020}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://scrumguides.org/scrum-guide.html
+      \endverb
+      \verb{url}
+      \verb https://scrumguides.org/scrum-guide.html
+      \endverb
+    \endentry
+    \entry{stellman2014}{book}{}
+      \name{author}{2}{}{%
+        {{hash=67f434d0cb73388df1b0f89e9433cbca}{%
+           family={Stellman},
+           familyi={S\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod}}}%
+        {{hash=c2c5c97c380a70aaf568ca42e948cc4d}{%
+           family={Greene},
+           familyi={G\bibinitperiod},
+           given={Jennifer},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {english}%
+      }
+      \list{location}{1}{%
+        {Sebastopol, CA}%
+      }
+      \list{publisher}{1}{%
+        {O'Reilly Media}%
+      }
+      \strng{namehash}{04904966bccd128ff1b6edc674660ee5}
+      \strng{fullhash}{04904966bccd128ff1b6edc674660ee5}
+      \strng{bibnamehash}{04904966bccd128ff1b6edc674660ee5}
+      \strng{authorbibnamehash}{04904966bccd128ff1b6edc674660ee5}
+      \strng{authornamehash}{04904966bccd128ff1b6edc674660ee5}
+      \strng{authorfullhash}{04904966bccd128ff1b6edc674660ee5}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-1-449-33192-4}
+      \field{title}{Learning Agile: Understanding Scrum, XP, Lean, and Kanban}
+      \field{year}{2014}
+    \endentry
+    \entry{fowler2018}{book}{}
+      \name{author}{1}{}{%
+        {{hash=312ac886938a9b2be4f8eb607567fe4c}{%
+           family={Fowler},
+           familyi={F\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {english}%
+      }
+      \list{location}{1}{%
+        {Boston}%
+      }
+      \list{publisher}{1}{%
+        {Addison-Wesley}%
+      }
+      \strng{namehash}{312ac886938a9b2be4f8eb607567fe4c}
+      \strng{fullhash}{312ac886938a9b2be4f8eb607567fe4c}
+      \strng{bibnamehash}{312ac886938a9b2be4f8eb607567fe4c}
+      \strng{authorbibnamehash}{312ac886938a9b2be4f8eb607567fe4c}
+      \strng{authornamehash}{312ac886938a9b2be4f8eb607567fe4c}
+      \strng{authorfullhash}{312ac886938a9b2be4f8eb607567fe4c}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{isbn}{978-0-13-468599-1}
+      \field{title}{Refactoring: Improving the Design of Existing Code}
+      \field{year}{2018}
+    \endentry
+    \entry{cohen2006}{book}{}
+      \name{author}{4}{}{%
+        {{hash=a64e3600a9f4284a09b2e1cad69e82ca}{%
+           family={Cohen},
+           familyi={C\bibinitperiod},
+           given={Jason},
+           giveni={J\bibinitperiod}}}%
+        {{hash=596f4520439e93aa4318f78710b4caea}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod}}}%
+        {{hash=140296dc072072c8e6f1f2d79e4484c8}{%
+           family={Beverly},
+           familyi={B\bibinitperiod},
+           given={Will},
+           giveni={W\bibinitperiod}}}%
+        {{hash=b5d6fb63550e3cb4d9d3935ba95c28e9}{%
+           family={Teleki},
+           familyi={T\bibinitperiod},
+           given={Steven},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {english}%
+      }
+      \list{location}{1}{%
+        {Austin, TX}%
+      }
+      \list{publisher}{1}{%
+        {SmartBear Software}%
+      }
+      \strng{namehash}{2c4411a3f5615787fcc83319a6ce21a9}
+      \strng{fullhash}{2c4411a3f5615787fcc83319a6ce21a9}
+      \strng{bibnamehash}{2c4411a3f5615787fcc83319a6ce21a9}
+      \strng{authorbibnamehash}{2c4411a3f5615787fcc83319a6ce21a9}
+      \strng{authornamehash}{2c4411a3f5615787fcc83319a6ce21a9}
+      \strng{authorfullhash}{2c4411a3f5615787fcc83319a6ce21a9}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Best Kept Secrets of Peer Code Review}
+      \field{year}{2006}
+    \endentry
+    \entry{agarwal2021}{book}{}
+      \name{author}{1}{}{%
+        {{hash=e87cac96655431cfe3c4a0e34a521930}{%
+           family={Agarwal},
+           familyi={A\bibinitperiod},
+           given={Gaurav},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {english}%
+      }
+      \list{location}{1}{%
+        {Birmingham}%
+      }
+      \list{publisher}{1}{%
+        {Packt Publishing}%
+      }
+      \strng{namehash}{e87cac96655431cfe3c4a0e34a521930}
+      \strng{fullhash}{e87cac96655431cfe3c4a0e34a521930}
+      \strng{bibnamehash}{e87cac96655431cfe3c4a0e34a521930}
+      \strng{authorbibnamehash}{e87cac96655431cfe3c4a0e34a521930}
+      \strng{authornamehash}{e87cac96655431cfe3c4a0e34a521930}
+      \strng{authorfullhash}{e87cac96655431cfe3c4a0e34a521930}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-1-80056-238-7}
+      \field{title}{Modern DevOps Practices: Implement and Secure DevOps in the Public Cloud with Cutting-Edge Tools, Tips, Tricks, and Techniques}
+      \field{year}{2021}
+    \endentry
+    \entry{fowler2003}{book}{}
+      \name{author}{1}{}{%
+        {{hash=312ac886938a9b2be4f8eb607567fe4c}{%
+           family={Fowler},
+           familyi={F\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {english}%
+      }
+      \list{location}{1}{%
+        {Boston}%
+      }
+      \list{publisher}{1}{%
+        {Addison-Wesley}%
+      }
+      \strng{namehash}{312ac886938a9b2be4f8eb607567fe4c}
+      \strng{fullhash}{312ac886938a9b2be4f8eb607567fe4c}
+      \strng{bibnamehash}{312ac886938a9b2be4f8eb607567fe4c}
+      \strng{authorbibnamehash}{312ac886938a9b2be4f8eb607567fe4c}
+      \strng{authornamehash}{312ac886938a9b2be4f8eb607567fe4c}
+      \strng{authorfullhash}{312ac886938a9b2be4f8eb607567fe4c}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{isbn}{978-0-321-19368-1}
+      \field{title}{UML Distilled: A Brief Guide to the Standard Object Modeling Language}
+      \field{year}{2003}
+    \endentry
+    \entry{michalica2025}{thesis}{}
+      \name{author}{1}{}{%
+        {{hash=340db1ef0c7aa8cb6b85f3f179e2687f}{%
+           family={Michalica},
+           familyi={M\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Mendelova univerzita v Brně, Provozně ekonomická fakulta, Ústav informatiky}%
+      }
+      \list{language}{1}{%
+        {czech}%
+      }
+      \list{location}{1}{%
+        {Brno}%
+      }
+      \strng{namehash}{340db1ef0c7aa8cb6b85f3f179e2687f}
+      \strng{fullhash}{340db1ef0c7aa8cb6b85f3f179e2687f}
+      \strng{bibnamehash}{340db1ef0c7aa8cb6b85f3f179e2687f}
+      \strng{authorbibnamehash}{340db1ef0c7aa8cb6b85f3f179e2687f}
+      \strng{authornamehash}{340db1ef0c7aa8cb6b85f3f179e2687f}
+      \strng{authorfullhash}{340db1ef0c7aa8cb6b85f3f179e2687f}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Návrh a implementace rozšiřujících modulů pro studijní informační systém Bakaláři}
+      \field{type}{Diplomová práce}
+      \field{year}{2025}
+    \endentry
+    \entry{krysta2025}{online}{}
+      \name{author}{1}{}{%
+        {{hash=63997fd059d2e6ac4457a7f61522c0ad}{%
+           family={Krysta},
+           familyi={K\bibinitperiod},
+           given={Jakub},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {czech}%
+      }
+      \list{publisher}{1}{%
+        {Propix group}%
+      }
+      \strng{namehash}{63997fd059d2e6ac4457a7f61522c0ad}
+      \strng{fullhash}{63997fd059d2e6ac4457a7f61522c0ad}
+      \strng{bibnamehash}{63997fd059d2e6ac4457a7f61522c0ad}
+      \strng{authorbibnamehash}{63997fd059d2e6ac4457a7f61522c0ad}
+      \strng{authornamehash}{63997fd059d2e6ac4457a7f61522c0ad}
+      \strng{authorfullhash}{63997fd059d2e6ac4457a7f61522c0ad}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{10}
+      \field{title}{Kolik stojí vývoj custom softwaru v ČR? Kompletní ceník 2025}
+      \field{urlday}{1}
+      \field{urlmonth}{1}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://propix.cz/kolik-stoji-vyvoj-custom-softwaru/
+      \endverb
+      \verb{url}
+      \verb https://propix.cz/kolik-stoji-vyvoj-custom-softwaru/
+      \endverb
+    \endentry
+    \entry{kameniksite2025}{book}{}
+      \name{author}{1}{}{%
+        {{hash=4d010a7d0efeb33bb34e2bfacf7fadd3}{%
+           family={Kameník},
+           familyi={K\bibinitperiod},
+           given={Pavel},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {czech}%
+      }
+      \list{publisher}{1}{%
+        {eJMŠKOLY / Publi}%
+      }
+      \strng{namehash}{4d010a7d0efeb33bb34e2bfacf7fadd3}
+      \strng{fullhash}{4d010a7d0efeb33bb34e2bfacf7fadd3}
+      \strng{bibnamehash}{4d010a7d0efeb33bb34e2bfacf7fadd3}
+      \strng{authorbibnamehash}{4d010a7d0efeb33bb34e2bfacf7fadd3}
+      \strng{authornamehash}{4d010a7d0efeb33bb34e2bfacf7fadd3}
+      \strng{authorfullhash}{4d010a7d0efeb33bb34e2bfacf7fadd3}
+      \field{extraname}{1}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-80-88673-30-9}
+      \field{title}{Svět sítí – jednoduše a srozumitelně}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://ejmskoly.publi.cz/book/6536
+      \endverb
+      \verb{url}
+      \verb https://ejmskoly.publi.cz/book/6536
+      \endverb
+    \endentry
+    \entry{kamenikkniha2025}{book}{}
+      \name{author}{1}{}{%
+        {{hash=4d010a7d0efeb33bb34e2bfacf7fadd3}{%
+           family={Kameník},
+           familyi={K\bibinitperiod},
+           given={Pavel},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {czech}%
+      }
+      \list{publisher}{1}{%
+        {eJMŠKOLY / Publi}%
+      }
+      \strng{namehash}{4d010a7d0efeb33bb34e2bfacf7fadd3}
+      \strng{fullhash}{4d010a7d0efeb33bb34e2bfacf7fadd3}
+      \strng{bibnamehash}{4d010a7d0efeb33bb34e2bfacf7fadd3}
+      \strng{authorbibnamehash}{4d010a7d0efeb33bb34e2bfacf7fadd3}
+      \strng{authornamehash}{4d010a7d0efeb33bb34e2bfacf7fadd3}
+      \strng{authorfullhash}{4d010a7d0efeb33bb34e2bfacf7fadd3}
+      \field{extraname}{2}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Hraj si se sítěmi: Cvičení nejen v Cisco Packet Traceru, I. díl}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://ejmskoly.publi.cz/book/6680
+      \endverb
+      \verb{url}
+      \verb https://ejmskoly.publi.cz/book/6680
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -1,0 +1,186 @@
+%--------------------------------------------------------------
+\subsection{Projekt 3 – Návrh a konfigurace počítačové sítě} %(3. ročník, Informační sítě)
+%--------------------------------------------------------------
+
+\subsubsection*{Cíl}
+Cílem projektu je navrhnout kompletní síťovou infrastrukturu pro fiktivní
+organizaci — od návrhu topologie a adresace přes konfiguraci aktivních prvků
+až po dokumentaci a testování. Žáci pracují v simulátoru Cisco Packet Tracer
+a navrhují síťové schéma v draw.io. Projekt přímo navazuje na učivo
+o směrování, adresaci a síťové bezpečnosti z učebnice \textit{Svět sítí –
+jednoduše a srozumitelně} \cite{kameniksite2025} a cvičebnice
+\textit{Hraj si se sítěmi} \cite{kamenikkniha2025}.
+
+\subsubsection*{Cílová skupina}
+Žáci 3. a 4. ročníku, předmět Informační sítě. Předpokládaná znalost IP
+adresování, subnettingu, základů směrování a přepínání a práce v Cisco Packet Traceru.
+
+\subsubsection*{Časová dotace}
+\noindent Projekt zabere 6 vyučovacích hodin (3 dvouhodinové bloky). \\
+
+\begin{itemize}
+    \item \textbf{Blok 1} – Analýza požadavků, návrh topologie, výpočet adresace a subnettingu, tabulka adresace, diagram sítě v draw.io, WBS diagram, RACI matice, analýza rizik, fiktivní rozpočet.
+    
+  \item \textbf{Blok 2} – Implementace sítě v Cisco Packet Traceru, konfigurace routerů, switchů a směrovacího protokolu, konfigurace DHCP.
+  
+  \item \textbf{Blok 3} – Konfigurace bezpečnosti (ACL, případně VLAN), testování, ladění chyb, dokončení dokumentace, prezentace.
+    
+\end{itemize}
+
+\subsubsection*{Role ve skupině}
+
+\begin{table}[h]
+  \centering
+  \caption{Role ve skupině – Projekt 4}
+  \source{Zdroj: vlastní příprava}
+  \label{tab:role_p4}
+  \begin{tabular}{p{3.5cm}p{9.5cm}}
+    \toprule
+    \textbf{Role} & \textbf{Náplň} \\
+    \midrule
+    Síťový architekt &
+      Navrhuje celkovou topologii sítě, provádí výpočet adresace
+      a subnettingu, vytváří diagram sítě v draw.io a tabulku adresace.
+      Zodpovídá za logickou správnost návrhu. \\
+      \midrule
+    Administrátor sítě &
+      Konfiguruje zařízení v Cisco Packet Traceru. \\
+      \midrule
+    Cyber Specialista &
+      Navrhuje a implementuje pravidla ACL, dokumentuje bezpečnostní politiku sítě a ověřuje její funkčnost. \\
+      \midrule
+    Tester a dokumentátor &
+      Provádí testování konektivity (ping, traceroute), zapisuje výsledky do testovacího protokolu a finalizuje celkovou síťovou dokumentaci. \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsubsection*{Varianty zadání}
+
+Každá varianta popisuje fiktivní organizaci s konkrétními požadavky na síťovou infrastrukturu. Skupina nejprve navrhne topologii a adresaci, poté implementuje síť v Cisco Packet Traceru. \\
+
+%\begin{enumerate}[label=\textbf{Varianta \Alph*:}]
+
+  \noindent\textbf{Varianta A: Síť střední školy se třemi budovami} \\
+    Střední škola má tři budovy: hlavní budovu (administrativa a učebny),
+    tělocvičnu a domov mládeže. Každá budova tvoří samostatnou LAN síť
+    propojenou routery. Požadavky:
+    \begin{itemize}
+      \item 3 pobočkové sítě (LAN A, LAN B, LAN C) — navrhněte adresaci
+        ze síťového rozsahu \texttt{192.168.0.0/16} tak, aby každá LAN
+        pojmula minimálně 50 hostů.
+      \item 3 routery (R1, R2, R3) propojené do topologie hvězda
+        s centrálním routerem R1 — navrhněte adresaci sériových linek.
+      \item Dynamické směrování: protokol OSPF, area 0.
+      \item Bezpečnost: ACL na R1 zakazující přístup z domova mládeže
+        (LAN C) do sítě administrativy (LAN A) na portu 80 a 443.
+      \item V každé LAN: switch, minimálně 2 koncová zařízení (PC),
+        tiskárna se statickou IP adresou.
+      \item DHCP server na R1 pro LAN B a LAN C (LAN A má statické
+        adresy).
+    \end{itemize}
+    
+    \textit{Výstup:} Diagram topologie (draw.io), tabulka adresace,
+    tabulka OSPF sousedství, dokumentace ACL pravidel, testovací
+    protokol (.pkt soubor).
+
+    \vspace{3mm}
+
+  \noindent\textbf{Varianta B: Firemní síť s pobočkami ve třech městech} \\
+    IT firma má sídlo v Praze a pobočky v Brně a Ostravě. Každá lokace  má vlastní LAN a WAN propojení přes routery simulující páteřní síť. Požadavky:
+
+    \vspace{3mm}
+    
+    \begin{itemize}
+      \item 3 lokace (Praha, Brno, Ostrava), každá s vlastní LAN sítí —
+        navrhněte adresaci ze síťového rozsahu \texttt{10.0.0.0/8}
+        s využitím VLSM tak, aby Praha měla min. 100 hostů, Brno min.
+        60 hostů a Ostrava min. 30 hostů.
+      \item WAN propojení routerů pomocí sériových linek — navrhněte
+        adresaci /30 podsítí pro každou WAN linku.
+      \item Dynamické směrování: protokol OSPF.
+      \item Bezpečnost: ACL zakazující přímou komunikaci mezi pobočkami
+        Brno a Ostrava (veškerý provoz musí procházet přes Praha).
+      \item Každá LAN: switch, 3 PC, server se statickou IP (webový
+        nebo souborový server dle výběru skupiny).
+      \item NAT/PAT na routeru Praha pro přístup do internetu
+        (simulace pomocí cloudového prvku v Packet Traceru).
+    \end{itemize}
+
+    \vspace{3mm}
+
+    \textit{Výstup:} Diagram topologie (draw.io), tabulka adresace s VLSM výpočtem, dokumentace OSPF a NAT konfigurace, testovací protokol, .pkt soubor.
+
+    \vspace{5mm}
+
+  \noindent\textbf{Varianta C: Nemocniční síť s oddělením provozu} \\
+    Nemocnice potřebuje oddělit síťový provoz administrativy, lékařských stanic a Wi-Fi sítě pro pacienty. Použijte technologii VLAN pro logické oddělení provozu v rámci jedné fyzické infrastruktury. Požadavky:
+
+    \vspace{3mm}
+    
+    \begin{itemize}
+      \item 1 router (R1), 2 L3 switche (SW1, SW2) a 4 L2 switche
+        pro koncová zařízení.
+      \item 3 VLANy: VLAN 10 – Administrativa
+        (\texttt{172.16.10.0/24}), VLAN 20 – Lékaři
+        (\texttt{172.16.20.0/24}), VLAN 30 – Pacienti Wi-Fi
+        (\texttt{172.16.30.0/24}).
+      \item Inter-VLAN routing přes Router-on-a-Stick (subinterfaces
+        na R1).
+      \item DHCP server na R1 pro všechny tři VLANy.
+      \item Bezpečnost: ACL zakazující přístup z VLAN 30 (pacienti)
+        do VLAN 10 a~VLAN 20 (pouze internet přes R1).
+      \item Trunk linky mezi switchi, access porty pro koncová zařízení.
+    \end{itemize}
+    
+    \vspace{3mm}
+    
+    \textit{Výstup:} Diagram topologie se znázorněním VLAN (draw.io),
+    tabulka adresace, tabulka VLAN, dokumentace trunk a access portů,
+    dokumentace ACL, testovací protokol, .pkt soubor.
+
+    \vspace{3mm}
+
+  \noindent\textbf{Varianta D: Školní datové centrum s redundancí} \\
+    Škola buduje malé datové centrum s požadavkem na redundanci
+    — výpadek jednoho routeru nebo switche nesmí přerušit provoz.
+    Požadavky:
+    \begin{itemize}
+      \item Topologie: 2 routery (R1, R2) propojené mezi sebou
+        i s oběma L3 switchi (SW1, SW2) — plná mesh mezi routery
+        a switchi.
+      \item LAN sítě: serverová
+        (\texttt{192.168.100.0/24}) a uživatelská
+        (\texttt{192.168.200.0/24}).
+      \item směrování: OSPF s nastavením priorit tak, aby R1 byl primárním DR.
+      \item STP (Spanning Tree Protocol) na switchích pro prevenci smyček — nastavte SW1 jako root bridge.
+      \item Statické adresy pro 3 servery v serverové síti, DHCP
+        pro uživatelskou síť.
+      \item Bezpečnost: Port Security na přístupových portech
+        switchů (max. 2 MAC adresy na port).
+    \end{itemize}
+
+    \vspace{3mm}
+    
+    \textit{Výstup:} Diagram topologie se znázorněním redundantních
+    linek (draw.io), tabulka adresace, dokumentace STP a OSPF
+    konfigurace, testovací protokol, .pkt soubor.
+
+%\end{enumerate}
+
+\subsubsection*{Povinné výstupy skupiny}
+\begin{itemize}
+  \item Soubor Cisco Packet Tracer (.pkt) s funkční sítí.
+  \item Diagram síťové topologie (draw.io) — fyzický i logický.
+  \item Tabulka adresace (zařízení, rozhraní, IP adresa, maska,
+    výchozí brána).
+  \item Tabulka směrovacích protokolů a bezpečnostní politika (ACL).
+  \item Testovací protokol (výsledky ping a traceroute mezi všemi
+    segmenty sítě).
+  \item Krátká prezentace s ukázkou funkční sítě (5–10 minut).
+\end{itemize}
+
+\subsubsection*{Způsob hodnocení}
+Hodnocení podle rubriky v Příloze~\ref{app:rubrika} s úpravou oblasti 2:
+místo kvality kódu se hodnotí správnost síťové konfigurace — správnost
+adresace, funkčnost směrování a funkčnost ACL pravidel a přehledně zpracovaná dokumentace sítě a celého projektu.

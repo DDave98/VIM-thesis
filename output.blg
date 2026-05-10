@@ -1,0 +1,5 @@
+[0] Config.pm:307> INFO - This is Biber 2.19
+[0] Config.pm:310> INFO - Logfile is 'output.blg'
+[80] biber:340> INFO - === Wed Apr 29, 2026, 12:50:08
+[280] Utils.pm:399> ERROR - Cannot find 'output.bcf'!
+[280] Biber.pm:136> INFO - ERRORS: 1

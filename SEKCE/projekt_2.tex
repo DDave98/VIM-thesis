@@ -1,0 +1,172 @@
+%--------------------------------------------------------------
+\subsection{Projekt 2 – Konfigurace serverové infrastruktury}
+%--------------------------------------------------------------
+
+\subsubsection*{Cíl}
+Cílem projektu je navrhnout, nakonfigurovat a~zdokumentovat proxmox server poskytující sadu síťových služeb pro konkrétní fiktivní organizaci rozdělený do samostatných LXC kontejnerů. Žáci si procvičí instalaci a~konfiguraci služeb, tvorbu administrátorských skriptů a~tvorbu technické dokumentace serverového prostředí.
+
+\subsubsection*{Cílová skupina}
+Žáci 3. nebo 4. ročníku, předmět Operační systémy. Předpokládaná znalost základů je základní administrace Linuxu, práce s příkazovým řádkem a~konfigurace základních síťových služeb.
+
+\subsubsection*{Časová dotace}
+\noindent Projekt zabere 6–8 vyučovacích hodin (3–4 dvouhodinové bloky). \\
+
+\begin{itemize}
+  \item \textbf{Blok 1} – Analýza požadavků, návrh architektury serveru, diagram zapojení infrastruktury, diagram zapojení kontejnerů (draw.io), WBS diagram, RACI matice, Ganttův diagram, analýza rizik, fiktivní rozpočet projektu, viz \ref{priloha_D}.
+  \item \textbf{Blok 2} – Instalace a~základní konfigurace Proxmox VE, vytvoření LXC kontejnerů, konfigurace síťování (bridge, VLAN, ...), přidělení prostředků (CPU, RAM, disk).
+  \item \textbf{Blok 3} – Konfigurace jednotlivých síťových služeb v kontejnerech, tvorba automatizačních skriptů.
+  \item \textbf{Blok 4} – Testování, ladění, dokončení dokumentace, prezentace.
+\end{itemize}
+
+\subsubsection*{Role ve skupině}
+
+\begin{table}[h]
+  \centering
+  \caption{Role ve skupině – Projekt 3}
+  \source{Zdroj: vlastní příprava}
+  \label{tab:role_p3}
+  \begin{tabular}{p{3.5cm}p{9.5cm}}
+    \toprule
+    \textbf{Role} & \textbf{Náplň} \\
+    \midrule
+    Systémový architekt &
+      Navrhuje celkovou architekturu serveru, vytváří diagram zapojení infrastruktury (draw.io), RACI matici a~Ganttův diagram. Koordinuje skupinu a~rozděluje úkoly. \\
+      \midrule
+    Administrátor síťových služeb &
+      Konfiguruje DHCP server, DNS server, FTP server a~další. Nastavuje oprávnění uživatelů a~přístupová práva. \\
+      \midrule
+      Administrátor virtualizace &
+      Instaluje a~konfiguruje Proxmox VE, vytváří a~spravuje LXC kontejnery, konfiguruje síťové bridge a~přiděluje prostředky jednotlivým kontejnerům. Zodpovídá za funkčnost virtualizační
+      vrstvy. \\
+      \midrule
+    Tester a~dokumentátor &
+      Vytváří testovací plán, provádí testování každé služby a~zapisuje výsledky do testovacího protokolu. Finalizuje technickou dokumentaci celého projektu. \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsubsection*{Varianty zadání}
+
+%\begin{enumerate}[label=\textbf{Varianta \Alph*:}]
+
+  \noindent\textbf{Infrastruktura pro střední školu} \\
+    Nakonfigurujte Proxmox VE s následujícími LXC kontejnery pro potřeby fiktivní střední školy:
+    \begin{itemize}
+      \item \textbf{CT-01 – Webový server} (Ubuntu 22.04 LTS):
+        Apache, virtuální hostitel \texttt{www.skola.local},
+        PHP 8.x, podpora \texttt{.htaccess}.
+        
+      \item \textbf{CT-02 – DNS server} (Debian 12):
+        BIND9, zóna \texttt{skola.local}, záznamy A pro CT-01,
+        CT-03 a~CT-04, reverzní zóna.
+        
+      \item \textbf{CT-03 – DHCP server} (Debian 12):
+        isc-dhcp-server, rozsah
+        \texttt{192.168.1.100 – 192.168.1.200},
+        statické rezervace pro tiskárny a~servery.
+        
+      \item \textbf{CT-04 – FTP server} (Ubuntu 22.04 LTS):
+        vsftpd, anonymní přístup pouze pro čtení do
+        \texttt{/var/ftp/public}, autentizovaný přístup pro
+        skupinu \texttt{ucitele}.
+        
+      \item \textbf{Síťování:} Všechny kontejnery jsou ve stejné
+        síti \texttt{192.168.1.0/24} přes Proxmox bridge
+        \texttt{vmbr0}. CT-03 přiděluje adresy ostatním zařízením
+        v síti.
+        
+      \item \textbf{Automatizace:} Bash skript spouštěný cronem
+        každý den ve 22:00 zálohuje obsah webového serveru
+        do sdíleného adresáře na hostiteli Proxmox.
+    \end{itemize}
+    
+    \vspace{3mm}
+
+  \noindent\textbf{Infrastruktura pro softwarovou firmu} \\
+    Nakonfigurujte Proxmox VE s následujícími LXC kontejnery pro potřeby fiktivní IT firmy DevSoft s.r.o.:
+    \begin{itemize}
+      \item \textbf{CT-01 – Webový server} (Ubuntu 22.04 LTS):
+        Nginx, HTTPS se self-signed certifikátem,
+        \texttt{devsoft.local} a~\texttt{git.devsoft.local}
+        jako virtuální hosté.
+        
+      \item \textbf{CT-02 – DNS server} (Debian 12):
+        BIND9, zóna \texttt{devsoft.local}, záznamy pro všechny
+        kontejnery a~pro \texttt{wiki.devsoft.local}.
+        
+      \item \textbf{CT-03 – Databázový server} (Debian 12):
+        MariaDB, databáze \texttt{devsoft\_db}, uživatel s omezenými
+        oprávněními (pouze SELECT, INSERT, UPDATE pro aplikační
+        uživatele), root přístup pouze z localhost.
+        
+      \item \textbf{CT-04 – SFTP server} (Ubuntu 22.04 LTS):
+        OpenSSH, skupina \texttt{developers} s přístupem do
+        \texttt{/srv/projects/}, chroot jail pro každého uživatele.
+        
+      \item \textbf{Síťování:} CT-01 a~CT-02 jsou dostupné z externí
+        sítě (\texttt{vmbr0}), CT-03 je pouze v interní síti
+        (\texttt{vmbr1}, \texttt{10.10.10.0/24}) přístupné pouze
+        z CT-01.
+        
+      \item \textbf{Automatizace:} Bash skript kontrolující každých
+        5 minut dostupnost Nginx (curl), při výpadku zapíše záznam
+        do \texttt{/var/log/monitor.log} a~odešle zprávu do syslogu.
+        
+    \end{itemize}
+
+    \vspace{3mm}
+
+  \noindent\textbf{Varianta C: Serverová infrastruktura pro nemocnici} \\
+    Nakonfigurujte linuxový server pro potřeby fiktivní nemocnice MedCentrum s důrazem na bezpečnost a~oddělení přístupu:
+
+    \begin{itemize}
+      \item \textbf{CT-01 – Load balancer / Reverzní proxy}
+        (Ubuntu 22.04 LTS): Nginx jako reverzní proxy
+        rozdělující provoz na CT-02 a~CT-03 (round-robin).
+        
+      \item \textbf{CT-02 – Aplikační servery}
+        (Ubuntu 22.04 LTS): Apache + PHP, identická konfigurace,
+        obě instance obsluhují stejnou aplikaci.
+        
+      \item \textbf{CT-03 – Databázový server} (Debian 12):
+        MariaDB dostupná pouze z interní sítě, databáze
+        \texttt{shopmax\_db}.
+        
+      \item \textbf{CT-04 – DNS server} (Debian 12):
+        BIND9, zóna \texttt{shopmax.local}.
+        
+      \item \textbf{Síťování:} Dvě sítě — DMZ
+        (\texttt{192.168.10.0/24}) pro CT-01, CT-02, CT-03
+        a~interní síť (\texttt{10.10.10.0/24}) pro CT-04.
+        CT-04 není přístupná z DMZ přímo, pouze přes CT-02
+        a~CT-03.
+
+        \item \textbf{CT-05 – DHCP server:} Statické rezervace pro 10 pracovních
+        stanic (IP adresy určí skupina), dynamický rozsah pro návštěvníky
+        Wi-Fi.
+        
+      \item \textbf{CT-06 – FTP server:} Přístup pouze pro skupinu \texttt{laboratori}, anonymní přístup zakázán, logování všech přenosů.
+        
+      \item \textbf{Automatizace:} Skript pro hromadné vytvoření
+        uživatelů ze souboru \texttt{users.csv} a~skript pro
+        denní zálohu databáze.
+    \end{itemize}
+
+%\end{enumerate}
+
+\subsubsection*{Povinné výstupy skupiny}
+\begin{itemize}
+  \item Funkční virtuální stroj s nakonfigurovanými službami.
+  \item Diagram zapojení infrastruktury (draw.io).
+  \item Repozitář konfiguračních souborů a~skriptů (GitHub).
+  \item Dokumentace konfigurace každé služby (použité příkazy,
+    konfigurační soubory, snímky obrazovky).
+  \item Testovací protokol (výsledky testování každé služby).
+  \item RACI matice a~Ganttův diagram projektu.
+  \item Prezentace výsledků (5–10 minut).
+  \item \textbf{Bonus}: služba bude částečně veřejně dostupná (pomocí cloudflare).
+\end{itemize}
+
+\subsubsection*{Způsob hodnocení}
+Hodnocení podle rubriky v Příloze~\ref{app:rubrika}. Zvláštní důraz je kladen na oblast 3 (dokumentace) — komplexnost projektové dokumentace (WBS, RACI, Gantt, analýza rizik, rozpočet) tvoří
+samostatně hodnocenou část, protože schopnost plánovat a~dokumentovat infrastrukturní projekt je v praxi DevOps a~systémového administrátora stejně důležitá jako technická konfigurace samotná.

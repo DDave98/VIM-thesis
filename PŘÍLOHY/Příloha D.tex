@@ -1,0 +1,508 @@
+\chapter{Ukázka vzorového řešení} \label{priloha_D}
+
+\subsection*{Analýza rizik} 
+Identifikuje možné hrozby pro úspěšné dokončení projektu. Skupina sestaví tabulku rizik obsahující popis rizika, odhadovanou pravděpodobnost, závažnost dopadu a navrhované opatření.
+
+\vspace{3mm}
+
+\begin{table}[h]
+  \centering
+  \caption{Vlastní příklad tabulky analýzy rizik pro projekt serverové infrastruktury}
+  \label{tab:rizika_os}
+  \begin{tabular}{p{4cm}ccp{4.5cm}}
+    \toprule
+    \textbf{Riziko} &
+    \textbf{Pravděpodobnost} &
+    \textbf{Dopad} &
+    \textbf{Opatření} \\
+    \midrule
+    Nekompatibilita HW s Proxmox VE &
+      Nízká & Vysoký &
+      Ověřit HW kompatibilitu před instalací, mít připravený záložní
+      stroj. \\ \midrule
+    Výpadek člena skupiny &
+      Střední & Střední &
+      RACI matice zajistí zastupitelnost, dokumentace umožní převzetí
+      úkolu. \\ \midrule
+    Nedostatek času na konfiguraci &
+      Střední & Vysoký &
+      Ganttův diagram upozorní na zpoždění, Scrum Master přerozdělí
+      úkoly. \\ \midrule
+    Ztráta konfigurace (selhání disku) &
+      Nízká & Vysoký &
+      Průběžné zálohování konfigurace do Git repozitáře. \\ \midrule
+    Neznalost specifické konfigurace &
+      Vysoká & Střední &
+      Konzultace s vyučujícím, využití oficiální dokumentace. \\ \midrule
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\newpage
+
+\subsection*{Fiktivní rozpočet projektu}
+Zohlední náklady na hardware, software (licence), pracovní čas a provozní náklady. Skupina sestaví tabulku s položkami, odhadovaným počtem hodin práce nebo jednorázovými
+náklady a celkovou cenou. Proxmox VE je open-source a bezplatný, skupina však ocení práci administrátorů dle běžných tržních sazeb \cite{krysta2025}.
+
+\vspace{3mm}
+
+\begin{table}[h]
+  \centering
+  \caption{Vlastní příklad fiktivního rozpočtu pro projekt \cite{krysta2025}}
+  \label{tab:rozpocet_os}
+  \begin{tabular}{p{4.5cm}ccr}
+    \toprule
+    \textbf{Položka} &
+    \textbf{Počet hodin} &
+    \textbf{Sazba (Kč/hod)} &
+    \textbf{Náklady (Kč)} \\
+    \midrule
+    Analýza a návrh infrastruktury & 3  & 900  & 2\,700  \\
+    Instalace Proxmox VE           & 2  & 800  & 1\,600  \\
+    Konfigurace LXC kontejnerů     & 4  & 800  & 3\,200  \\
+    Konfigurace síťových služeb    & 8  & 900  & 7\,200  \\
+    Tvorba skriptů                 & 4  & 1\,000 & 4\,000 \\
+    Testování a ladění             & 3  & 800  & 2\,400  \\
+    Technická dokumentace          & 3  & 700  & 2\,100  \\
+    \midrule
+    Server (hw, jednorázově) & — & —    & 25\,000 \\
+    Proxmox VE (open-source)       & — & —    & 0       \\
+    Doménové jméno (rok)           & — & —    & 300     \\
+    \midrule
+    \textbf{Celkem}                & \textbf{27} & &
+      \textbf{48\,500} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\newpage
+
+\subsection*{Identifikační listina projektu}
+Základní dokument, který oficiálně zahajuje projekt. Definuje jeho hlavní cíle, rozsah, klíčové zúčastněné strany (stakeholdery) a pravomoci projektového manažera. Slouží jako „ústava“ projektu, na které se všichni shodli.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=1\textwidth]{Obrázky/Identifikacni_listina_projektu.jpg}
+  \caption{Příklad identifikační listiny projektu}
+  \label{fig:Identifikacni_listina_projektu}
+\end{figure}
+
+\newpage
+
+\subsection*{Logický rámec projektu}
+Tabulka zachycuje celkové cíle projektu, jednotlivé kroky, ukazatele, které je ověří a očekávané výsledky a výstupy projektu. Vzorová tabulka viz níže.
+
+\begin{table}[ht]
+  \centering
+    \label{tab:logicky_ramec_projektu}
+    \caption{Obecný příklad tabulky analýzy rámce projektu}
+    \begin{tabular}{|p{3.5cm}|p{2.5cm}|p{2.5cm}|p{2.5cm}|p{2.5cm}|}
+        \hline
+        & \textbf{Logické kroky} & \textbf{Objektivně ověřitelné ukazatele} & \textbf{Zdroje a prostředky ověření ukazatelů} & \textbf{Předpoklady a rizika projektu} \\ \hline
+        
+        \textbf{Celkový cíl projektu} & Text popisující základní vlastnosti a parametry. & Další technické specifikace. & Zhodnocení aktuálního stavu. & \centering X \tabularnewline \hline
+        
+        \textbf{Specifický cíl projektu} & Výčet konkrétních unikátních bodů. & Doplňující informace k řešení. & Trendy a budoucí směřování. & Popis rizik a příležitostí. \\ \hline
+        
+        \textbf{Očekávané výsledky a výstupy projektu} & Definice krátkodobých a dlouhodobých cílů. & Očekávané výsledky projektu. & Strategický rámec. & Harmonogram a milníky. \\ \hline
+        
+        \textbf{Klíčové aktivity} & 
+        - Bod 1 \newline 
+        - Bod 2 \newline 
+        - Bod 3 & 
+        - Analýza A \newline 
+        - Analýza B & 
+        \centering X & \tabularnewline \hline
+    \end{tabular}
+\end{table}
+
+\newpage
+
+\subsection*{Usecase diagram}
+Vizualizace toho, jak uživatelé (aktéři) interagují se systémem. Ukazuje jednotlivé scénáře použití (případy užití) a pomáhá pochopit funkční požadavky na software z pohledu koncového uživatele.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=1\textwidth]{Obrázky/usecase_diagram.png}
+  \caption{Příklad diagramu případů užití \cite{michalica2025}}
+  \label{fig:github}
+\end{figure}
+
+\newpage
+
+\subsection*{ER diagram databázové struktury}
+Grafický model databáze. Znázorňuje logickou strukturu dat – konkrétně entity (např. „Zákazník“, „Objednávka“), jejich vlastnosti a vzájemné vztahy. Je to nezbytný podklad před samotnou tvorbou databáze. Model byl vytvořen bezplatným nástrojem dbdiagram\footnote{Nástroj lze nalést na adrese: \url{https://dbdiagram.io/home}}.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=1\textwidth]{Obrázky/ER_diagram.png}
+  \caption{Vlastní příklad entity relation diagramu \cite{michalica2025}}
+  \label{fig:ER_diagram}
+\end{figure}
+
+\newpage
+
+\subsection*{WBS diagram}
+
+Metoda hierarchického rozpadu projektu na menší, řiditelné části (balíčky práce). Pomáhá zajistit, aby se na nic nezapomnělo, a lépe odhadnout časovou a finanční náročnost celku.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=1\textwidth]{Obrázky/WBS_hierarchie.png}
+  \caption{Vlastní příklad hiearchické WBS}
+  \label{fig:WBS_diagram}
+\end{figure}
+
+\subsection*{Kanban}
+ Agilní metoda řízení práce pomocí vizualizace úkolů na nástěnce (typicky sloupce „K udělání“, „Rozpracováno“, „Hotovo“). Cílem je plynulý tok práce a eliminace úzkých hrdel v týmu.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=1\textwidth]{Obrázky/Trello.png}
+  \caption{Příklad kanban tabule v aplikaci trello}
+  \label{fig:trello_kanban}
+\end{figure}
+
+\newpage
+
+\subsection*{Ganttův diagram}
+
+Časová osa projektu, která graficky znázorňuje posloupnost úkolů, jejich délku a vzájemné vazby (co na co navazuje). Skvělý nástroj pro plánování termínů a sledování postupu v čase.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=1\textwidth]{Obrázky/Gantt_old.png}
+  \caption{Vlastní příklad Ganttova diagramu}
+  \label{fig:Gantt2}
+\end{figure}
+
+\newpage
+
+\subsection*{Platforma Github}
+Cloudová platforma pro hostování a správu verzí zdrojového kódu pomocí nástroje Git. Umožňuje vývojářům spolupracovat na projektech, sledovat historii změn a spravovat různé verze softwaru.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=1\textwidth]{Obrázky/github.png}
+  \caption{Platforma github}
+  \source{Zdroj: https://github.com/DDave98}
+  \label{fig:github}
+\end{figure}
+
+\subsection*{Proxmox platforma}
+Open-source platforma pro virtualizaci serverů. Umožňuje na jednom fyzickém stroji spouštět a spravovat více virtuálních počítačů (VM) nebo kontejnerů (LXC), což šetří hardware a zjednodušuje správu infrastruktury.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=1\textwidth]{Obrázky/Proxmox_Virtual_Environment.png}
+  \caption{Grafické rozhraní serveru Proxmox VE}
+  \source{screenshot vlastního serveru}
+  \label{fig:proxmox_ve}
+\end{figure}
+
+\newpage
+
+\subsection*{Diagram zapojení infrastruktury}
+Tento diagram slouží jako vizualizace síťové topologie a infrastruktury projektu. Jeho hlavním účelem je poskytnout přehled o tom, jak jsou jednotlivé hardwarové a softwarové komponenty vzájemně propojeny a jakým způsobem v systému proudí data.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=1\textwidth]{Obrázky/eduxo_Netlab.drawio.png}
+  \caption{Příklad zapojení virtuální infrastruktury}
+  \sorce{zdroj: https://github.com/eduxo/Netlab/tree/main}
+  \label{fig:zapojeni_infrastruktury}
+\end{figure}
+
+\newpage
+
+
+\subsection*{Diagram síťové topologie}
+\noindent Použité zařízení a adresní rozsahy:
+\begin{itemize}
+  \item Routery: R1 (centrální, hlavní budova), R2 (tělocvična),
+    R3 (domov mládeže)
+  \item Switche: SW1 (LAN A), SW2 (LAN B), SW3 (LAN C)
+  \item Síťový rozsah: \texttt{192.168.0.0/16}
+  \item LAN A (administrativa): \texttt{192.168.1.0/24}
+  \item LAN B (tělocvična): \texttt{192.168.2.0/24}
+  \item LAN C (domov mládeže): \texttt{192.168.3.0/24}
+  \item WAN R1–R2: \texttt{10.0.0.0/30}
+  \item WAN R1–R3: \texttt{10.0.0.4/30}
+  \item Směrovací protokol: OSPF, area 0
+\end{itemize}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\textwidth]{Obrázky/diagram_topologie.png}
+  \caption{Diagram síťové topologie – Síť střední školy (Varianta A)}
+  \source{zdroj: vlastní tvorba}
+  \label{fig:topologie}
+\end{figure}
+
+\newpage
+
+\subsection*{Tabulka adresace}
+Tabulka adresace zachycuje IP adresy, masky podsítí a výchozí brány
+všech zařízení v navržené síti. Statické adresy jsou přiděleny všem
+serverovým zařízením a síťovým prvkům. Koncová zařízení v LAN B a LAN C
+získávají adresu dynamicky od DHCP serveru běžícího na R1.
+
+\begin{center}
+\begin{tabular}{llllll}
+  \toprule
+  \textbf{Zařízení} &
+  \textbf{Rozhraní} &
+  \textbf{IP adresa} &
+  \textbf{Maska} &
+  \textbf{Brána} &
+  \textbf{Poznámka} \\
+  \midrule
+
+  \multicolumn{6}{l}{\textit{Router R1 – Hlavní budova}} \\
+  \midrule
+  R1 & Fa0/0   & 192.168.1.1 & /24 & —           & LAN A \\
+  R1 & Se0/0/0 & 10.0.0.1    & /30 & —           & WAN R1–R2 \\
+  R1 & Se0/0/1 & 10.0.0.5    & /30 & —           & WAN R1–R3 \\
+  \midrule
+
+  \multicolumn{6}{l}{\textit{Router R2 – Tělocvična}} \\
+  \midrule
+  R2 & Fa0/0   & 192.168.2.1 & /24 & —           & LAN B \\
+  R2 & Se0/0/0 & 10.0.0.2    & /30 & —           & WAN R2–R1 \\
+  \midrule
+
+  \multicolumn{6}{l}{\textit{Router R3 – Domov mládeže}} \\
+  \midrule
+  R3 & Fa0/0   & 192.168.3.1 & /24 & —           & LAN C \\
+  R3 & Se0/0/0 & 10.0.0.6    & /30 & —           & WAN R3–R1 \\
+  \midrule
+
+  \multicolumn{6}{l}{\textit{LAN A – Administrativa (statické adresy)}} \\
+  \midrule
+  PC-A1       & NIC & 192.168.1.10  & /24 & 192.168.1.1 & Správce sítě \\
+  PC-A2       & NIC & 192.168.1.11  & /24 & 192.168.1.1 & Sekretariát \\
+  Tiskárna-A1 & NIC & 192.168.1.50  & /24 & 192.168.1.1 & Statická rezervace \\
+  Server-A1   & NIC & 192.168.1.100 & /24 & 192.168.1.1 & Souborový server \\
+  \midrule
+
+  \multicolumn{6}{l}{\textit{LAN B – Tělocvična (DHCP)}} \\
+  \midrule
+  PC-B1       & NIC & 192.168.2.100 & /24 & 192.168.2.1 & DHCP \\
+  PC-B2       & NIC & 192.168.2.101 & /24 & 192.168.2.1 & DHCP \\
+  Tiskárna-B1 & NIC & 192.168.2.50  & /24 & 192.168.2.1 & Statická rezervace \\
+  \midrule
+
+  \multicolumn{6}{l}{\textit{LAN C – Domov mládeže (DHCP)}} \\
+  \midrule
+  PC-C1       & NIC & 192.168.3.100 & /24 & 192.168.3.1 & DHCP \\
+  PC-C2       & NIC & 192.168.3.101 & /24 & 192.168.3.1 & DHCP \\
+  Tiskárna-C1 & NIC & 192.168.3.50  & /24 & 192.168.3.1 & Statická rezervace \\
+  \bottomrule
+\end{tabular}
+\end{center}
+\vspace{3mm}
+\begin{center}
+  \small Tabulka C.1: Tabulka adresace – Síť střední školy (Varianta A)
+
+  \source{zdroj: vlastní tvorba}
+\end{center}
+
+\vspace{6mm}
+
+\subsection*{Tabulka směrovacích protokolů}
+Tabulka zachycuje konfiguraci směrovacího protokolu OSPF na všech třech routerech. Uvádí, které sítě jsou do OSPF zahrnuty, v jaké
+oblasti a jaký je stav sousedství (adjacency) po úspěšné konfiguraci.
+
+\vspace{6mm}
+
+\begin{center}
+\begin{tabular}{lllll}
+  \toprule
+  \textbf{Router} &
+  \textbf{Síť} &
+  \textbf{Wildcard} &
+  \textbf{Oblast} &
+  \textbf{Soused} \\
+  \midrule
+
+  \multicolumn{5}{l}{\textit{Konfigurace OSPF – Process ID 1}} \\
+  \midrule
+  R1 & 192.168.1.0 & 0.0.0.255 & area 0 & — \\
+  R1 & 10.0.0.0    & 0.0.0.3   & area 0 & R2 (10.0.0.2) \\
+  R1 & 10.0.0.4    & 0.0.0.3   & area 0 & R3 (10.0.0.6) \\
+  \midrule
+  R2 & 192.168.2.0 & 0.0.0.255 & area 0 & — \\
+  R2 & 10.0.0.0    & 0.0.0.3   & area 0 & R1 (10.0.0.1) \\
+  \midrule
+  R3 & 192.168.3.0 & 0.0.0.255 & area 0 & — \\
+  R3 & 10.0.0.4    & 0.0.0.3   & area 0 & R1 (10.0.0.5) \\
+  \midrule
+
+  \multicolumn{5}{l}{\textit{Směrovací tabulka R1 (show ip route)}} \\
+  \midrule
+  R1 & 192.168.1.0/24 & přímo připojená & Fa0/0   & — \\
+  R1 & 192.168.2.0/24 & OSPF (O)        & via R2  & 10.0.0.2 \\
+  R1 & 192.168.3.0/24 & OSPF (O)        & via R3  & 10.0.0.6 \\
+  R1 & 10.0.0.0/30    & přímo připojená & Se0/0/0 & — \\
+  R1 & 10.0.0.4/30    & přímo připojená & Se0/0/1 & — \\
+  \bottomrule
+\end{tabular}
+\end{center}
+\vspace{3mm}
+\begin{center}
+  \small Tabulka C.2: Tabulka směrovacích protokolů – OSPF
+
+  \source{zdroj: vlastní tvorba}
+\end{center}
+
+\newpage
+
+\subsection*{Tabulka bezpečnostních politik}
+ACL pravidla jsou aplikována na rozhraní Fa0/0 routeru R1 ve směru
+\textbf{out} — filtrují odchozí provoz směřující do sítě administrativy
+(LAN A). Cílem je zamezit přístupu žáků z domova mládeže (LAN C)
+na webové služby v síti administrativy.
+
+\vspace{6mm}
+
+\begin{center}
+\begin{tabular}{llllll}
+  \toprule
+  \textbf{Číslo} &
+  \textbf{Akce} &
+  \textbf{Protokol} &
+  \textbf{Zdroj} &
+  \textbf{Cíl} &
+  \textbf{Port / Popis} \\
+  \midrule
+  10 & deny   & tcp & 192.168.3.0/24 & 192.168.1.0/24
+     & 80 (HTTP) \\
+  20 & deny   & tcp & 192.168.3.0/24 & 192.168.1.0/24
+     & 443 (HTTPS) \\
+  30 & permit & ip  & any            & any
+     & any \\
+  \midrule
+  \multicolumn{6}{l}{\textit{Aplikace ACL na rozhraní:}} \\
+  \midrule
+  \multicolumn{2}{l}{Název ACL:} &
+  \multicolumn{4}{l}{BLOK\_LAN\_C} \\
+  \multicolumn{2}{l}{Router:} &
+  \multicolumn{4}{l}{R1} \\
+  \multicolumn{2}{l}{Rozhraní:} &
+  \multicolumn{4}{l}{Fa0/0} \\
+  \multicolumn{2}{l}{Směr:} &
+  \multicolumn{4}{l}{out (odchozí do LAN A)} \\
+  \bottomrule
+\end{tabular}
+\end{center}
+\vspace{3mm}
+\begin{center}
+  \small Tabulka C.3: Bezpečnostní politika – ACL pravidla
+
+  \source{zdroj: vlastní tvorba}
+\end{center}
+
+\newpage
+
+\subsection*{Testovací protokol pro síť}
+
+\begin{center}
+\begin{tabular}{p{0.5cm}p{5cm}p{5.5cm}p{2cm}}
+  \toprule
+  \textbf{č.} &
+  \textbf{Testovací případ} &
+  \textbf{Očekávaný výsledek} &
+  \textbf{Stav} \\
+  \midrule
+
+  \multicolumn{4}{l}{\textit{1. Konektivita v rámci LAN}} \\
+  \midrule
+
+  1 & ping PC-A1 → PC-A2
+    & 4/4 pakety, ztráta 0\,\%
+    & $\square$ OK $\square$ FAIL \\[3mm]
+
+  2 & ping PC-B1 → brána R2
+    & 4/4 pakety, ztráta 0\,\%
+    & $\square$ OK $\square$ FAIL \\[3mm]
+
+  3 & ping PC-C1 → brána R3
+    & 4/4 pakety, ztráta 0\,\%
+    & $\square$ OK $\square$ FAIL \\
+  \midrule
+
+  \multicolumn{4}{l}{\textit{2. Konektivita mezi LAN sítěmi (směrování)}} \\
+  \midrule
+
+  4 & ping PC-A1 → PC-B1
+    & 4/4 pakety, ztráta 0\,\%
+    & $\square$ OK $\square$ FAIL \\[3mm]
+
+  5 & ping PC-A1 → PC-C1
+    & 4/4 pakety, ztráta 0\,\%
+    & $\square$ OK $\square$ FAIL \\[3mm]
+
+  6 & ping PC-B1 → PC-C1
+    & 4/4 pakety, ztráta 0\,\%
+    & $\square$ OK $\square$ FAIL \\[3mm]
+
+  7 & tracert PC-A1 → PC-C1
+    & Cesta přes R1 → R3 (3 skoky)
+    & $\square$ OK $\square$ FAIL \\
+  \midrule
+
+  \multicolumn{4}{l}{\textit{3. Ověření WAN konektivity}} \\
+  \midrule
+
+  8 & ping R1 → R2 (WAN)
+    & 4/4 pakety, ztráta 0\,\%
+    & $\square$ OK $\square$ FAIL \\[3mm]
+
+  9 & ping R1 → R3 (WAN)
+    & 4/4 pakety, ztráta 0\,\%
+    & $\square$ OK $\square$ FAIL \\
+  \midrule
+
+  \multicolumn{4}{l}{\textit{4. Ověření DHCP}} \\
+  \midrule
+
+  10 & DHCP adresa PC-B1
+     & IP z rozsahu .100–.200, brána .2.1
+     & $\square$ OK $\square$ FAIL \\[3mm]
+
+  11 & DHCP adresa PC-C1
+     & IP z rozsahu .100–.200, brána .3.1
+     & $\square$ OK $\square$ FAIL \\[3mm]
+
+  12 & Statická rezervace tiskárny
+     & Adresa 192.168.1.50 po restartu
+     & $\square$ OK $\square$ FAIL \\
+  \midrule
+
+  \multicolumn{4}{l}{\textit{5. Ověření bezpečnostní politiky (ACL)}} \\
+  \midrule
+
+  13 & ACL blokuje HTTP (port 80)
+     & LAN C → LAN A port 80 odmítnuto
+     & $\square$ OK $\square$ FAIL \\[3mm]
+
+  14 & ACL blokuje HTTPS (port 443)
+     & LAN C → LAN A port 443 odmítnuto
+     & $\square$ OK $\square$ FAIL \\[3mm]
+
+  15 & ACL povoluje ICMP LAN C → A
+     & ping 192.168.1.10 z PC-C1 projde
+     & $\square$ OK $\square$ FAIL \\[3mm]
+
+  16 & ACL neblokuje LAN B → A
+     & port 80 z PC-B1 do LAN A povolen
+     & $\square$ OK $\square$ FAIL \\
+  \bottomrule
+\end{tabular}
+\end{center}
+\vspace{3mm}
+\begin{center}
+  \small Tabulka C.4: Testovací protokol – Síť střední školy (Varianta A)
+
+  \source{zdroj: vlastní tvorba}
+\end{center}
